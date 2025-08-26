@@ -1,0 +1,143 @@
+import React, { useState } from "react";
+import { ChevronDown, Menu, X } from "lucide-react";
+import { Button } from "./ui/button";
+
+const Header = () => {
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [activeDropdown, setActiveDropdown] = useState(null);
+
+  const navItems = [
+    { title: "Ana Sayfa", href: "/" },
+    { title: "nShield", href: "/nshield" },
+    {
+      title: "Hosting",
+      href: "/hosting",
+      dropdown: [
+        { title: "Web Hosting", href: "/web-hosting" },
+        { title: "WordPress Hosting", href: "/wordpress-hosting" },
+        { title: "Reseller Hosting", href: "/reseller-hosting" },
+      ],
+    },
+    {
+      title: "Sunucular",
+      href: "/servers",
+      dropdown: [
+        { title: "VPS Sunucu", href: "/vps" },
+        { title: "Dedike Sunucu", href: "/dedicated" },
+        { title: "Cloud Sunucu", href: "/cloud" },
+      ],
+    },
+    {
+      title: "Destek",
+      href: "/support",
+      dropdown: [
+        { title: "Yardım Merkezi", href: "/help" },
+        { title: "İletişim", href: "/contact" },
+        { title: "Canlı Destek", href: "/live-support" },
+      ],
+    },
+  ];
+
+  return (
+    <header className="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-gray-800">
+      <div className="container mx-auto px-4 py-4">
+        <div className="flex items-center justify-between">
+          {/* Logo */}
+          <div className="flex items-center">
+            <h1 className="text-2xl font-bold text-blue-500">limithane</h1>
+          </div>
+
+          {/* Desktop Navigation */}
+          <nav className="hidden lg:flex items-center space-x-8">
+            {navItems.map((item) => (
+              <div
+                key={item.title}
+                className="relative"
+                onMouseEnter={() => item.dropdown && setActiveDropdown(item.title)}
+                onMouseLeave={() => setActiveDropdown(null)}
+              >
+                <a
+                  href={item.href}
+                  className="flex items-center text-gray-300 hover:text-white transition-colors duration-200"
+                >
+                  {item.title}
+                  {item.dropdown && (
+                    <ChevronDown className="ml-1 h-4 w-4" />
+                  )}
+                </a>
+
+                {/* Dropdown Menu */}
+                {item.dropdown && activeDropdown === item.title && (
+                  <div className="absolute top-full left-0 mt-2 w-48 bg-gray-900 border border-gray-700 rounded-lg shadow-xl z-50">
+                    <div className="py-2">
+                      {item.dropdown.map((dropdownItem) => (
+                        <a
+                          key={dropdownItem.title}
+                          href={dropdownItem.href}
+                          className="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800 transition-colors duration-200"
+                        >
+                          {dropdownItem.title}
+                        </a>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
+            ))}
+          </nav>
+
+          {/* Customer Panel Button */}
+          <div className="flex items-center space-x-4">
+            <Button className="hidden lg:inline-flex bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white px-6 py-2 rounded-lg transition-all duration-200">
+              👤 Müşteri Paneli
+            </Button>
+
+            {/* Mobile Menu Toggle */}
+            <button
+              className="lg:hidden text-white"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+            >
+              {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            </button>
+          </div>
+        </div>
+
+        {/* Mobile Menu */}
+        {isMenuOpen && (
+          <div className="lg:hidden mt-4 pb-4 border-t border-gray-800">
+            <nav className="flex flex-col space-y-4 pt-4">
+              {navItems.map((item) => (
+                <div key={item.title}>
+                  <a
+                    href={item.href}
+                    className="text-gray-300 hover:text-white transition-colors duration-200"
+                  >
+                    {item.title}
+                  </a>
+                  {item.dropdown && (
+                    <div className="ml-4 mt-2 space-y-2">
+                      {item.dropdown.map((dropdownItem) => (
+                        <a
+                          key={dropdownItem.title}
+                          href={dropdownItem.href}
+                          className="block text-sm text-gray-400 hover:text-white transition-colors duration-200"
+                        >
+                          {dropdownItem.title}
+                        </a>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              ))}
+              <Button className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white px-6 py-2 rounded-lg transition-all duration-200 mt-4">
+                👤 Müşteri Paneli
+              </Button>
+            </nav>
+          </div>
+        )}
+      </div>
+    </header>
+  );
+};
+
+export default Header;
