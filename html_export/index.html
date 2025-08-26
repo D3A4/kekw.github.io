@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limithane - Güçlü Hosting Çözümleri</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #000; color: #fff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+        .gradient-text { background: linear-gradient(135deg, #a855f7 0%, #3b82f6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .btn-primary { background: linear-gradient(135deg, #9333ea 0%, #2563eb 100%); }
+        .btn-primary:hover { background: linear-gradient(135deg, #7c3aed 0%, #1d4ed8 100%); }
+        .card-hover:hover { transform: scale(1.05); border-color: #6b7280; }
+        .transition-all { transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="bg-black text-white">
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-gray-800">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center">
+                    <h1 class="text-2xl font-bold text-blue-500">limithane</h1>
+                </div>
+                <nav class="hidden lg:flex items-center space-x-8">
+                    <a href="index.html" class="text-white hover:text-blue-400">Ana Sayfa</a>
+                    <div class="relative group">
+                        <a href="#" class="text-gray-300 hover:text-white flex items-center">
+                            Hosting <i class="fas fa-chevron-down ml-1"></i>
+                        </a>
+                        <div class="absolute top-full left-0 mt-2 w-48 bg-gray-900 border border-gray-700 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                            <div class="py-2">
+                                <a href="cpanel-hosting.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">cPanel Hosting</a>
+                                <a href="cpanel-reseller.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">cPanel Reseller</a>
+                                <a href="corporate-hosting.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Corporate Hosting</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <a href="#" class="text-gray-300 hover:text-white flex items-center">
+                            Sunucular <i class="fas fa-chevron-down ml-1"></i>
+                        </a>
+                        <div class="absolute top-full left-0 mt-2 w-48 bg-gray-900 border border-gray-700 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                            <div class="py-2">
+                                <a href="vds.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Virtual Server (VDS)</a>
+                                <a href="dedicated-server.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Dedicated Server</a>
+                                <a href="performance-server.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Performance Server</a>
+                                <a href="nested-server.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Nested Server</a>
+                                <a href="storage-server.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Storage Server</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="relative group">
+                        <a href="#" class="text-gray-300 hover:text-white flex items-center">
+                            Oyun Sunucuları <i class="fas fa-chevron-down ml-1"></i>
+                        </a>
+                        <div class="absolute top-full left-0 mt-2 w-48 bg-gray-900 border border-gray-700 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
+                            <div class="py-2">
+                                <a href="minecraft.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Minecraft</a>
+                                <a href="fivem.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Fivem</a>
+                                <a href="ark.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Ark</a>
+                                <a href="mta.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">MTA</a>
+                                <a href="knight-online.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Knight Online</a>
+                                <a href="metin2.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Metin 2</a>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="domain.html" class="text-gray-300 hover:text-white">Domain</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    <button class="hidden lg:inline-flex btn-primary text-white px-6 py-2 rounded-lg transition-all duration-200">
+                        <i class="fas fa-user mr-2"></i> Müşteri Paneli
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative min-h-screen bg-gradient-to-br from-black via-gray-900 to-black flex items-center pt-20">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute inset-0 bg-gradient-radial from-purple-500/20 to-transparent"></div>
+            <div class="absolute inset-0 bg-gradient-radial from-blue-500/20 to-transparent"></div>
+        </div>
+        
+        <div class="container mx-auto px-4 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="space-y-4">
+                        <h1 class="text-5xl lg:text-7xl font-bold leading-tight">
+                            <span class="text-white">Güçlü</span><br>
+                            <span class="gradient-text">Hosting</span><br>
+                            <span class="text-white">Çözümleri</span>
+                        </h1>
+                        <p class="text-xl text-gray-300 max-w-lg">
+                            Limithane ile profesyonel web hosting, VPS ve bulut sunucu hizmetleri. 
+                            %99.9 uptime garantisi ile işinizi güvende tutun.
+                        </p>
+                    </div>
+                    
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="btn-primary text-white px-8 py-4 text-lg rounded-lg transition-all duration-200 group">
+                            Hemen Başla <i class="fas fa-arrow-right ml-2 group-hover:translate-x-1 transition-transform"></i>
+                        </button>
+                        <button class="border border-gray-600 text-gray-300 hover:text-white hover:border-gray-400 px-8 py-4 text-lg rounded-lg transition-all duration-200">
+                            Planları İncele
+                        </button>
+                    </div>
+                    
+                    <div class="grid grid-cols-3 gap-6 pt-8">
+                        <div class="text-center group">
+                            <div class="bg-gradient-to-br from-purple-600/20 to-blue-600/20 p-4 rounded-full w-16 h-16 mx-auto mb-3 group-hover:scale-110 transition-transform duration-200">
+                                <i class="fas fa-shield-alt text-purple-400 text-2xl"></i>
+                            </div>
+                            <h3 class="font-semibold text-white">Güvenli</h3>
+                            <p class="text-sm text-gray-400">SSL Sertifikası</p>
+                        </div>
+                        <div class="text-center group">
+                            <div class="bg-gradient-to-br from-purple-600/20 to-blue-600/20 p-4 rounded-full w-16 h-16 mx-auto mb-3 group-hover:scale-110 transition-transform duration-200">
+                                <i class="fas fa-bolt text-purple-400 text-2xl"></i>
+                            </div>
+                            <h3 class="font-semibold text-white">Hızlı</h3>
+                            <p class="text-sm text-gray-400">SSD Diskler</p>
+                        </div>
+                        <div class="text-center group">
+                            <div class="bg-gradient-to-br from-purple-600/20 to-blue-600/20 p-4 rounded-full w-16 h-16 mx-auto mb-3 group-hover:scale-110 transition-transform duration-200">
+                                <i class="fas fa-globe text-purple-400 text-2xl"></i>
+                            </div>
+                            <h3 class="font-semibold text-white">Global</h3>
+                            <p class="text-sm text-gray-400">CDN Desteği</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <div class="relative bg-gradient-to-br from-purple-600/20 to-blue-600/20 backdrop-blur-sm rounded-2xl p-8 border border-gray-700">
+                        <div class="space-y-4">
+                            <div class="bg-gray-800/50 rounded-lg p-4 border border-gray-600">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-green-400 text-sm">● Online</span>
+                                    <span class="text-gray-400 text-sm">99.9% Uptime</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="bg-gradient-to-r from-green-400 to-blue-400 h-2 rounded-full"></div>
+                                    <div class="flex justify-between text-sm text-gray-400">
+                                        <span>CPU: 2.4GHz</span>
+                                        <span>RAM: 8GB</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-gray-800/50 rounded-lg p-4 border border-gray-600">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-blue-400 text-sm">● Processing</span>
+                                    <span class="text-gray-400 text-sm">Load: 45%</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="bg-gradient-to-r from-blue-400 to-purple-400 h-2 rounded-full w-1/2"></div>
+                                    <div class="flex justify-between text-sm text-gray-400">
+                                        <span>SSD: 250GB</span>
+                                        <span>Bandwidth: Unlimited</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-gray-800/50 rounded-lg p-4 border border-gray-600">
+                                <div class="flex items-center justify-between mb-2">
+                                    <span class="text-purple-400 text-sm">● Secure</span>
+                                    <span class="text-gray-400 text-sm">SSL Active</span>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="bg-gradient-to-r from-purple-400 to-pink-400 h-2 rounded-full w-4/5"></div>
+                                    <div class="flex justify-between text-sm text-gray-400">
+                                        <span>Firewall: Active</span>
+                                        <span>Backup: Daily</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="absolute -top-4 -right-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-semibold animate-pulse">
+                            %99.9 Uptime
+                        </div>
+                        <div class="absolute -bottom-4 -left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            24/7 Destek
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="py-20 bg-gradient-to-b from-black to-gray-900">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl lg:text-5xl font-bold text-white mb-6">
+                    Hosting <span class="gradient-text">Hizmetlerimiz</span>
+                </h2>
+                <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                    İşletmenizin büyümesi için ihtiyaç duyduğunuz tüm hosting çözümleri. 
+                    Küçük bloglardan büyük e-ticaret sitelerine kadar her ihtiyaca uygun planlar.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Web Hosting Card -->
+                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6 hover:border-gray-600 transition-all duration-300 card-hover">
+                    <div class="text-center mb-6">
+                        <div class="bg-gradient-to-br from-blue-600 to-cyan-600 p-4 rounded-full w-16 h-16 mx-auto mb-4">
+                            <i class="fas fa-globe text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-white text-xl mb-2">Web Hosting</h3>
+                        <p class="text-gray-400 mb-4">
+                            Hızlı ve güvenilir web hosting çözümleri. SSD diskler ve unlimited bandwidth ile.
+                        </p>
+                    </div>
+                    
+                    <ul class="space-y-2 mb-6">
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            SSD Diskler
+                        </li>
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            Unlimited Bandwidth
+                        </li>
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            Free SSL
+                        </li>
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            cPanel Kontrol Paneli
+                        </li>
+                    </ul>
+                    
+                    <div class="border-t border-gray-700 pt-6">
+                        <div class="text-center mb-4">
+                            <span class="text-3xl font-bold text-white">₺29</span>
+                            <span class="text-gray-400">/ay</span>
+                        </div>
+                        <button class="w-full bg-gradient-to-r from-blue-600 to-cyan-600 hover:opacity-90 text-white py-3 rounded-lg transition-all duration-200">
+                            Satın Al
+                        </button>
+                    </div>
+                </div>
+
+                <!-- VPS Server Card -->
+                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6 hover:border-gray-600 transition-all duration-300 card-hover">
+                    <div class="text-center mb-6">
+                        <div class="bg-gradient-to-br from-purple-600 to-pink-600 p-4 rounded-full w-16 h-16 mx-auto mb-4">
+                            <i class="fas fa-server text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-white text-xl mb-2">VPS Sunucu</h3>
+                        <p class="text-gray-400 mb-4">
+                            Özel sanal sunucular ile tam kontrol. Root erişimi ve özelleştirilebilir yapılandırma.
+                        </p>
+                    </div>
+                    
+                    <ul class="space-y-2 mb-6">
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            Root Erişimi
+                        </li>
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            SSD Storage
+                        </li>
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            Dedicated IP
+                        </li>
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            24/7 İzleme
+                        </li>
+                    </ul>
+                    
+                    <div class="border-t border-gray-700 pt-6">
+                        <div class="text-center mb-4">
+                            <span class="text-3xl font-bold text-white">₺99</span>
+                            <span class="text-gray-400">/ay</span>
+                        </div>
+                        <button class="w-full bg-gradient-to-r from-purple-600 to-pink-600 hover:opacity-90 text-white py-3 rounded-lg transition-all duration-200">
+                            Satın Al
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Game Server Card -->
+                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6 hover:border-gray-600 transition-all duration-300 card-hover">
+                    <div class="text-center mb-6">
+                        <div class="bg-gradient-to-br from-green-600 to-teal-600 p-4 rounded-full w-16 h-16 mx-auto mb-4">
+                            <i class="fas fa-gamepad text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-white text-xl mb-2">Oyun Sunucuları</h3>
+                        <p class="text-gray-400 mb-4">
+                            Minecraft, FiveM, ARK ve daha fazlası için optimize edilmiş oyun sunucuları.
+                        </p>
+                    </div>
+                    
+                    <ul class="space-y-2 mb-6">
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            DDoS Koruması
+                        </li>
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            Düşük Ping
+                        </li>
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            Mod Desteği
+                        </li>
+                        <li class="text-gray-300 flex items-center text-sm">
+                            <div class="w-2 h-2 bg-gradient-to-r from-purple-400 to-blue-400 rounded-full mr-3"></div>
+                            Control Panel
+                        </li>
+                    </ul>
+                    
+                    <div class="border-t border-gray-700 pt-6">
+                        <div class="text-center mb-4">
+                            <span class="text-3xl font-bold text-white">₺49</span>
+                            <span class="text-gray-400">/ay</span>
+                        </div>
+                        <button class="w-full bg-gradient-to-r from-green-600 to-teal-600 hover:opacity-90 text-white py-3 rounded-lg transition-all duration-200">
+                            Satın Al
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <button class="border border-purple-600 text-purple-400 hover:bg-purple-600 hover:text-white px-8 py-3 text-lg rounded-lg transition-all duration-200">
+                    Tüm Planları Karşılaştır
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-800">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid lg:grid-cols-5 gap-8">
+                <div class="lg:col-span-1">
+                    <div class="mb-6">
+                        <h2 class="text-2xl font-bold text-blue-500 mb-4">limithane</h2>
+                        <p class="text-gray-400 mb-6">
+                            Türkiye'nin en güvenilir hosting sağlayıcısı. 
+                            2015'ten beri kesintisiz hizmet sunuyoruz.
+                        </p>
+                    </div>
+
+                    <div class="flex items-center space-x-4 mb-6">
+                        <div class="bg-gray-800 p-2 rounded-lg">
+                            <i class="fas fa-shield-alt text-green-400"></i>
+                        </div>
+                        <div class="bg-gray-800 p-2 rounded-lg">
+                            <i class="fas fa-globe text-blue-400"></i>
+                        </div>
+                        <div class="bg-gray-800 p-2 rounded-lg">
+                            <i class="fas fa-headphones text-purple-400"></i>
+                        </div>
+                    </div>
+
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-blue-500 transition-colors duration-200 p-2 bg-gray-800 rounded-lg hover:bg-gray-700">
+                            <i class="fab fa-facebook"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-sky-400 transition-colors duration-200 p-2 bg-gray-800 rounded-lg hover:bg-gray-700">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-pink-500 transition-colors duration-200 p-2 bg-gray-800 rounded-lg hover:bg-gray-700">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-blue-600 transition-colors duration-200 p-2 bg-gray-800 rounded-lg hover:bg-gray-700">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Hizmetler</h3>
+                    <ul class="space-y-3">
+                        <li><a href="cpanel-hosting.html" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">cPanel Hosting</a></li>
+                        <li><a href="vds.html" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">VPS Sunucu</a></li>
+                        <li><a href="dedicated-server.html" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">Dedicated Server</a></li>
+                        <li><a href="domain.html" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">Domain Kayıt</a></li>
+                        <li><a href="minecraft.html" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">Oyun Sunucuları</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Destek</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">Yardım Merkezi</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">Canlı Destek</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">Ticket Sistemi</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">Video Eğitimler</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-semibold mb-4">Şirket</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">Hakkımızda</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">Kariyer</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">Blog</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white transition-colors duration-200 text-sm">İş Ortaklığı</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-semibold mb-4">İletişim</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="bg-purple-600/20 p-3 rounded-lg mr-4">
+                                <i class="fas fa-phone text-purple-400"></i>
+                            </div>
+                            <div>
+                                <div class="text-white font-medium">Telefon</div>
+                                <div class="text-gray-400">+90 (212) 123 45 67</div>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-center">
+                            <div class="bg-blue-600/20 p-3 rounded-lg mr-4">
+                                <i class="fas fa-envelope text-blue-400"></i>
+                            </div>
+                            <div>
+                                <div class="text-white font-medium">E-posta</div>
+                                <div class="text-gray-400">info@limithane.com</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-gray-800 bg-gray-900/50 mt-12 pt-6">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <div class="text-gray-400 text-sm mb-4 md:mb-0">
+                        © 2025 Limithane. Tüm hakları saklıdır.
+                    </div>
+                    <div class="flex items-center space-x-6 text-sm text-gray-400">
+                        <span>🔒 SSL Korumalı</span>
+                        <span>⚡ 99.9% Uptime</span>
+                        <span>🛡️ DDoS Koruması</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple mobile menu toggle
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const mobileMenu = document.querySelector('.mobile-menu');
+        
+        if (mobileMenuBtn) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>
