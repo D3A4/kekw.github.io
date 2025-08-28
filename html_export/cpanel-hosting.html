@@ -8,11 +8,9 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <style>
         body { background-color: #000; color: #fff; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-        .gradient-text { background: linear-gradient(135deg, #a855f7 0%, #3b82f6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+        .gradient-text { background: linear-gradient(135deg, #a855f7 0%, #3b82f6 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
         .btn-primary { background: linear-gradient(135deg, #9333ea 0%, #2563eb 100%); }
-        .btn-primary:hover { background: linear-gradient(135deg, #7c3aed 0%, #1d4ed8 100%); }
-        .card-hover:hover { transform: scale(1.05); border-color: #6b7280; }
-        .transition-all { transition: all 0.3s ease; }
+        .card-hover:hover { transform: scale(1.05); }
     </style>
 </head>
 <body class="bg-black text-white">
@@ -20,34 +18,18 @@
     <header class="fixed top-0 left-0 right-0 z-50 bg-black/80 backdrop-blur-md border-b border-gray-800">
         <div class="container mx-auto px-4 py-4">
             <div class="flex items-center justify-between">
-                <div class="flex items-center">
-                    <h1 class="text-2xl font-bold text-blue-500">limithane</h1>
-                </div>
+                <h1 class="text-2xl font-bold text-blue-500">limithane</h1>
                 <nav class="hidden lg:flex items-center space-x-8">
                     <a href="index.html" class="text-gray-300 hover:text-white">Ana Sayfa</a>
-                    <div class="relative group">
-                        <a href="#" class="text-white hover:text-blue-400 flex items-center">
-                            Hosting <i class="fas fa-chevron-down ml-1"></i>
-                        </a>
-                        <div class="absolute top-full left-0 mt-2 w-48 bg-gray-900 border border-gray-700 rounded-lg shadow-xl opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                            <div class="py-2">
-                                <a href="cpanel-hosting.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">cPanel Hosting</a>
-                                <a href="cpanel-reseller.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">cPanel Reseller</a>
-                                <a href="corporate-hosting.html" class="block px-4 py-2 text-sm text-gray-300 hover:text-white hover:bg-gray-800">Corporate Hosting</a>
-                            </div>
-                        </div>
-                    </div>
+                    <a href="cpanel-hosting.html" class="text-white">cPanel Hosting</a>
+                    <a href="domain.html" class="text-gray-300 hover:text-white">Alan Adı</a>
                 </nav>
-                <div class="flex items-center space-x-4">
-                    <button class="hidden lg:inline-flex btn-primary text-white px-6 py-2 rounded-lg transition-all duration-200">
-                        <i class="fas fa-user mr-2"></i> Müşteri Paneli
-                    </button>
-                </div>
+                <button class="btn-primary text-white px-6 py-2 rounded-lg">Müşteri Paneli</button>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section -->
+    <!-- Hero -->
     <section class="py-20 bg-gradient-to-br from-black via-gray-900 to-black pt-32">
         <div class="container mx-auto px-4">
             <div class="text-center mb-16">
@@ -56,342 +38,105 @@
                 </h1>
                 <p class="text-xl text-gray-300 max-w-3xl mx-auto">
                     Dünyanın en popüler kontrol paneli cPanel ile web hosting hizmeti. 
-                    Kolay kullanım, güçlü özellikler ve 7/24 destek ile web sitenizi yönetin.
+                    Kolay kullanım, güçlü özellikler ve 7/24 destek.
                 </p>
-            </div>
-
-            <div class="grid md:grid-cols-3 lg:grid-cols-5 gap-6 mb-16">
-                <div class="text-center group">
-                    <div class="bg-gradient-to-br from-purple-600/20 to-blue-600/20 p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform duration-200">
-                        <i class="fas fa-server text-purple-400 text-2xl"></i>
-                    </div>
-                    <h3 class="font-semibold text-white mb-2">cPanel Kontrol Paneli</h3>
-                    <p class="text-sm text-gray-400">Kolay kullanımlı cPanel ile site yönetimi</p>
-                </div>
-                <div class="text-center group">
-                    <div class="bg-gradient-to-br from-purple-600/20 to-blue-600/20 p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform duration-200">
-                        <i class="fas fa-bolt text-purple-400 text-2xl"></i>
-                    </div>
-                    <h3 class="font-semibold text-white mb-2">Yüksek Performans</h3>
-                    <p class="text-sm text-gray-400">SSD diskler ve LiteSpeed web sunucusu</p>
-                </div>
-                <div class="text-center group">
-                    <div class="bg-gradient-to-br from-purple-600/20 to-blue-600/20 p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform duration-200">
-                        <i class="fas fa-shield-alt text-purple-400 text-2xl"></i>
-                    </div>
-                    <h3 class="font-semibold text-white mb-2">Güvenlik</h3>
-                    <p class="text-sm text-gray-400">SSL sertifikası ve malware koruması</p>
-                </div>
-                <div class="text-center group">
-                    <div class="bg-gradient-to-br from-purple-600/20 to-blue-600/20 p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform duration-200">
-                        <i class="fas fa-hdd text-purple-400 text-2xl"></i>
-                    </div>
-                    <h3 class="font-semibold text-white mb-2">Yedekleme</h3>
-                    <p class="text-sm text-gray-400">Otomatik günlük yedekleme sistemi</p>
-                </div>
-                <div class="text-center group">
-                    <div class="bg-gradient-to-br from-purple-600/20 to-blue-600/20 p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform duration-200">
-                        <i class="fas fa-globe text-purple-400 text-2xl"></i>
-                    </div>
-                    <h3 class="font-semibold text-white mb-2">Global CDN</h3>
-                    <p class="text-sm text-gray-400">CloudFlare CDN ile hızlı içerik dağıtımı</p>
-                </div>
             </div>
         </div>
     </section>
 
-    <!-- Pricing Section -->
+    <!-- Pricing -->
     <section class="py-20 bg-gradient-to-b from-gray-900 to-black">
         <div class="container mx-auto px-4">
             <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold text-white mb-6">
-                    cPanel Hosting <span class="text-purple-400">Planları</span>
-                </h2>
-                <p class="text-xl text-gray-300">
-                    İhtiyacınıza uygun cPanel hosting planını seçin
-                </p>
+                <h2 class="text-4xl font-bold text-white mb-6">cPanel Hosting Planları</h2>
             </div>
 
-            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
-                <!-- Başlangıç Plan -->
-                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6 hover:border-gray-600 transition-all duration-300 card-hover">
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Başlangıç -->
+                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6 card-hover">
                     <div class="text-center">
-                        <h3 class="text-white text-xl mb-2">Başlangıç</h3>
-                        <p class="text-gray-400 mb-4">Kişisel web siteleri için ideal</p>
+                        <h3 class="text-xl text-white mb-2">Başlangıç</h3>
+                        <p class="text-gray-400 mb-4">Kişisel projeler için</p>
                         <div class="py-4">
                             <span class="text-4xl font-bold text-white">₺29</span>
                             <span class="text-gray-400">/ay</span>
                         </div>
                     </div>
-
-                    <ul class="space-y-3 mb-6">
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            1 Web Sitesi
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            10 GB SSD Depolama
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Unlimited Bandwidth
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Ücretsiz SSL Sertifikası
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            cPanel Kontrol Paneli
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            5 E-posta Hesabı
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            24/7 E-posta Desteği
-                        </li>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>1 Web Sitesi</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>10 GB SSD</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>Unlimited Bandwidth</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>Free SSL</li>
                     </ul>
-
-                    <button class="w-full bg-gray-800 hover:bg-gray-700 text-white border border-gray-700 hover:border-gray-600 py-3 rounded-lg transition-all duration-200">
-                        Satın Al
-                    </button>
+                    <button class="w-full bg-gray-800 hover:bg-gray-700 text-white py-3 rounded-lg">Satın Al</button>
                 </div>
 
-                <!-- Profesyonel Plan -->
-                <div class="bg-gray-900/50 border border-purple-500 rounded-lg p-6 hover:border-gray-600 transition-all duration-300 card-hover transform scale-105">
-                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                        <span class="bg-gradient-to-r from-purple-600 to-blue-600 text-white px-4 py-1 rounded-full text-sm">En Popüler</span>
+                <!-- Profesyonel -->
+                <div class="bg-gray-900/50 border border-purple-500 rounded-lg p-6 card-hover scale-105">
+                    <div class="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-purple-600 text-white px-3 py-1 rounded-full text-sm">En Popüler</span>
                     </div>
-                    
                     <div class="text-center">
-                        <h3 class="text-white text-xl mb-2">Profesyonel</h3>
-                        <p class="text-gray-400 mb-4">Büyüyen işletmeler için</p>
+                        <h3 class="text-xl text-white mb-2">Profesyonel</h3>
+                        <p class="text-gray-400 mb-4">İşletmeler için</p>
                         <div class="py-4">
                             <span class="text-4xl font-bold text-white">₺59</span>
                             <span class="text-gray-400">/ay</span>
                         </div>
                     </div>
-
-                    <ul class="space-y-3 mb-6">
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            5 Web Sitesi
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            50 GB SSD Depolama
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Unlimited Bandwidth
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Unlimited E-posta
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            7/24 Canlı Destek
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Günlük Yedekleme
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            CloudFlare CDN
-                        </li>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>5 Web Sitesi</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>50 GB SSD</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>Unlimited Email</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>7/24 Canlı Destek</li>
                     </ul>
-
-                    <button class="w-full btn-primary text-white py-3 rounded-lg transition-all duration-200">
-                        Satın Al
-                    </button>
+                    <button class="w-full btn-primary text-white py-3 rounded-lg">Satın Al</button>
                 </div>
 
-                <!-- İş Plan -->
-                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6 hover:border-gray-600 transition-all duration-300 card-hover">
+                <!-- İş -->
+                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6 card-hover">
                     <div class="text-center">
-                        <h3 class="text-white text-xl mb-2">İş</h3>
-                        <p class="text-gray-400 mb-4">Yüksek trafikli siteler için</p>
+                        <h3 class="text-xl text-white mb-2">İş</h3>
+                        <p class="text-gray-400 mb-4">Yüksek trafik için</p>
                         <div class="py-4">
                             <span class="text-4xl font-bold text-white">₺99</span>
                             <span class="text-gray-400">/ay</span>
                         </div>
                     </div>
-
-                    <ul class="space-y-3 mb-6">
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Unlimited Web Sitesi
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            100 GB SSD Depolama
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            7/24 Öncelikli Destek
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Malware Tarama
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Staging Environment
-                        </li>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>Unlimited Siteler</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>100 GB SSD</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>Öncelikli Destek</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>Malware Tarama</li>
                     </ul>
-
-                    <button class="w-full bg-gray-800 hover:bg-gray-700 text-white border border-gray-700 hover:border-gray-600 py-3 rounded-lg transition-all duration-200">
-                        Satın Al
-                    </button>
+                    <button class="w-full bg-gray-800 hover:bg-gray-700 text-white py-3 rounded-lg">Satın Al</button>
                 </div>
 
-                <!-- Enterprise Plan -->
-                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6 hover:border-gray-600 transition-all duration-300 card-hover">
+                <!-- Enterprise -->
+                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6 card-hover">
                     <div class="text-center">
-                        <h3 class="text-white text-xl mb-2">Enterprise</h3>
+                        <h3 class="text-xl text-white mb-2">Enterprise</h3>
                         <p class="text-gray-400 mb-4">Kurumsal çözümler</p>
                         <div class="py-4">
                             <span class="text-4xl font-bold text-white">₺199</span>
                             <span class="text-gray-400">/ay</span>
                         </div>
                     </div>
-
-                    <ul class="space-y-3 mb-6">
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            200 GB SSD Depolama
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Saatlik Yedekleme
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Dedicated IP
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            White Label cPanel
-                        </li>
+                    <ul class="space-y-2 mb-6">
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>200 GB SSD</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>Dedicated IP</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>White Label</li>
+                        <li class="flex items-center text-sm"><i class="fas fa-check text-green-400 mr-2"></i>Saatlik Yedek</li>
                     </ul>
-
-                    <button class="w-full bg-gray-800 hover:bg-gray-700 text-white border border-gray-700 hover:border-gray-600 py-3 rounded-lg transition-all duration-200">
-                        Satın Al
-                    </button>
-                </div>
-            </div>
-
-            <div class="text-center mt-12">
-                <p class="text-gray-400 mb-4">
-                    Tüm planlar 30 gün para iade garantisi ile gelir
-                </p>
-                <button class="border border-purple-600 text-purple-400 hover:bg-purple-600 hover:text-white px-8 py-3 rounded-lg transition-all duration-200">
-                    Ücretsiz Deneme
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <!-- Technical Specifications -->
-    <section class="py-20 bg-gradient-to-b from-black to-gray-900">
-        <div class="container mx-auto px-4">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl font-bold text-white mb-6">Teknik Özellikler</h2>
-            </div>
-
-            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6">
-                    <h3 class="text-lg font-semibold text-white mb-4">Sunucu Teknolojisi</h3>
-                    <ul class="space-y-2">
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            LiteSpeed Web Server
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            PHP 8.2, 8.1, 7.4
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            MySQL 8.0
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            CloudLinux OS
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            SSD Diskler
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6">
-                    <h3 class="text-lg font-semibold text-white mb-4">cPanel Özellikleri</h3>
-                    <ul class="space-y-2">
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            File Manager
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Email Yönetimi
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Subdomain Oluşturma
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            FTP Hesapları
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Cron Jobs
-                        </li>
-                    </ul>
-                </div>
-
-                <div class="bg-gray-900/50 border border-gray-700 rounded-lg p-6">
-                    <h3 class="text-lg font-semibold text-white mb-4">Güvenlik</h3>
-                    <ul class="space-y-2">
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Ücretsiz SSL
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            DDoS Koruması
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Malware Tarama
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            Firewall
-                        </li>
-                        <li class="text-gray-300 flex items-center text-sm">
-                            <i class="fas fa-check text-green-400 mr-3"></i>
-                            IP Engelleme
-                        </li>
-                    </ul>
+                    <button class="w-full bg-gray-800 hover:bg-gray-700 text-white py-3 rounded-lg">Satın Al</button>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
-    <footer class="bg-black border-t border-gray-800">
-        <div class="container mx-auto px-4 py-8">
-            <div class="text-center">
-                <p class="text-gray-400">© 2025 Limithane. Tüm hakları saklıdır.</p>
-            </div>
+    <footer class="bg-black border-t border-gray-800 py-8">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">© 2025 Limithane. Tüm hakları saklıdır.</p>
         </div>
     </footer>
 </body>
