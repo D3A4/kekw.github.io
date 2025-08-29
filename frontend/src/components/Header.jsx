@@ -155,6 +155,13 @@ const Header = () => {
                 </div>
               ))}
               
+              {/* Mobile Language Selector */}
+              <div className="pt-4 border-t border-gray-800 sm:hidden">
+                <div className="mb-4">
+                  <LanguageSelector />
+                </div>
+              </div>
+              
               {/* Mobile Login */}
               <div className="pt-4 border-t border-gray-800">
                 <Button
