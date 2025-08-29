@@ -152,36 +152,14 @@ const Header = () => {
                 </div>
               ))}
               
-              {/* Mobile Auth */}
+              {/* Mobile Login */}
               <div className="pt-4 border-t border-gray-800">
-                {isAuthenticated ? (
-                  <div className="space-y-2">
-                    <div className="text-white text-sm">
-                      Merhaba, {user?.full_name}
-                    </div>
-                    <Button
-                      variant="outline"
-                      className="w-full border-purple-600 text-purple-400 hover:bg-purple-600 hover:text-white"
-                      onClick={() => window.location.href = '/dashboard'}
-                    >
-                      Panel
-                    </Button>
-                    <Button
-                      variant="outline"
-                      className="w-full border-red-600 text-red-400 hover:bg-red-600 hover:text-white"
-                      onClick={logout}
-                    >
-                      Çıkış Yap
-                    </Button>
-                  </div>
-                ) : (
-                  <Button
-                    className="w-full bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white px-6 py-2 rounded-lg transition-all duration-200"
-                    onClick={() => setShowAuthModal(true)}
-                  >
-                    Giriş / Kayıt Ol
-                  </Button>
-                )}
+                <Button
+                  onClick={handleWiseCPRedirect}
+                  className="w-full bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white px-6 py-2 rounded-lg transition-all duration-200"
+                >
+                  {t('loginRegister')}
+                </Button>
               </div>
             </nav>
           </div>
