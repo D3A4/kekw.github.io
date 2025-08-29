@@ -308,7 +308,7 @@ const resources = {
       cpanelReseller: "cPanel Reseller",
       corporateHosting: "Unternehmens-Hosting",
       domain: "Domain",
-      servers: "Server",
+      servers: "Virtual Server",
       vdsServer: "Virtual Server (VDS)",
       dedicatedServer: "Dedicated Server",
       performanceServer: "Performance-Server",
