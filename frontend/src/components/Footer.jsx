@@ -73,8 +73,7 @@ const Footer = () => {
             <div className="mb-6">
               <h2 className="text-2xl font-bold text-blue-500 mb-4">limithane</h2>
               <p className="text-gray-400 mb-6">
-                Türkiye'nin en güvenilir hosting sağlayıcısı. 
-                2015'ten beri kesintisiz hizmet sunuyoruz.
+                {t('footerDescription')}
               </p>
             </div>
 
