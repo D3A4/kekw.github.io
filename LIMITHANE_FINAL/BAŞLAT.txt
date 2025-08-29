@@ -1,0 +1,22 @@
+LİMİTHANE - HAZIIR WEBSITE
+===========================
+
+🚀 NASIL BAŞLATILIR:
+
+1️⃣ Bu klasördeki TÜM DOSYALARI hosting'ine yükle
+2️⃣ index.html ana dizinde olsun
+3️⃣ static/ klasörü de beraber olsun
+4️⃣ HAZIIR! Çalışır
+
+💻 YEREL TEST:
+- Bu klasöre git
+- python -m http.server 8000
+- Browser'da localhost:8000 aç
+
+✅ NE VAR:
+- 3 dil (TR/EN/DE)
+- 11 VDS paketi (₺140-₺740)  
+- Mobil uyumlu
+- Gerçek Limithane fiyatları
+
+🎯 SADECE YÜKle - ÇALIŞIR!
