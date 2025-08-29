@@ -1,6 +1,7 @@
 import React from "react";
 import { Button } from "./ui/button";
 import { ArrowRight, Shield, Zap, Globe } from "lucide-react";
+import { useLanguage } from "../contexts/LanguageContext";
 
 const HeroSection = () => {
   return (
