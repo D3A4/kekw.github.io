@@ -190,12 +190,19 @@ const Footer = () => {
         <div className="container mx-auto px-4 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-gray-400 text-sm mb-4 md:mb-0">
-              © 2025 Limithane. Tüm hakları saklıdır.
+              {t('allRightsReserved')}
             </div>
             <div className="flex items-center space-x-6 text-sm text-gray-400">
-              <span>🔒 SSL Korumalı</span>
-              <span>⚡ 99.9% Uptime</span>
-              <span>🛡️ DDoS Koruması</span>
+              <span>{t('sslProtected')}</span>
+              <span>⚡ {t('uptime')}</span>
+              <span>{t('ddosProtected')}</span>
+            </div>
+          </div>
+          
+          {/* KDV Uyarısı */}
+          <div className="text-center mt-4 pt-4 border-t border-gray-800">
+            <div className="text-gray-500 text-sm">
+              {t('vatDisclaimer')}
             </div>
           </div>
         </div>
