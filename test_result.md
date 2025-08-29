@@ -102,7 +102,7 @@
 # Testing Data - Main Agent and testing sub agent both should log testing data below this section
 #====================================================================================================
 
-## user_problem_statement: "Create a pixel-perfect clone of nodesty.com/tr named 'Limithane' and enhance it with functional purchase system, realistic pricing, and enhanced features"
+## user_problem_statement: "Create a pixel-perfect clone of nodesty.com/tr named 'Limithane' and enhance it with functional purchase system, realistic pricing, enhanced features, and multi-language support (Turkish, English, German)"
 
 ## backend:
   - task: "Basic FastAPI backend with MongoDB"
