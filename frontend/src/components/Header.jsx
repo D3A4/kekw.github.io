@@ -73,11 +73,11 @@ const Header = () => {
               >
                 <a
                   href={item.href}
-                  className="flex items-center text-gray-300 hover:text-white transition-colors duration-200"
+                  className="text-gray-300 hover:text-white transition-colors duration-200 flex items-center space-x-1"
                 >
-                  {item.title}
+                  <span>{item.title}</span>
                   {item.dropdown && (
-                    <ChevronDown className="ml-1 h-4 w-4" />
+                    <ChevronDown className="w-4 h-4" />
                   )}
                 </a>
 
