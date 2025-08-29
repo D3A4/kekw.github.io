@@ -182,6 +182,13 @@ const resources = {
       getStarted: "Get Started",
       viewPlans: "View Plans",
       
+      // Hero Features  
+      secure: "Secure",
+      sslCertificate: "SSL Certificate",
+      fast: "Fast",
+      global: "Global",
+      cdnSupport: "CDN Support",
+      
       // Features Section
       featuresTitle: "Why Limithane?",
       featuresSubtitle: "Features specially designed for your modern web hosting needs. Security, performance and reliability together.",
