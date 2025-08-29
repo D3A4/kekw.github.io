@@ -63,29 +63,89 @@ const PricingSection = () => {
     vds: [
       {
         name: "VDS #1",
-        description: "Başlangıç seviye projeler için",
+        description: "4GB DDR4 Ram, 4vCore İşlemci",
         monthlyPrice: 140,
         yearlyPrice: 1400,
         popular: false,
         features: [
-          "4GB DDR4 RAM",
+          "4GB DDR4 Ram",
           "4vCore E5-2699v4 İşlemci",
-          "40GB NVMe SSD Depolama",
+          "40GB NVME SSD Depolama",
           "Limitsiz Trafik",
           "Seçilebilir İşletim Sistemi",
           "DDoS Guard"
         ]
       },
       {
+        name: "VDS #2", 
+        description: "6GB DDR4 Ram, 4vCore İşlemci",
+        monthlyPrice: 160,
+        yearlyPrice: 1600,
+        popular: false,
+        features: [
+          "6GB DDR4 Ram",
+          "4vCore E5-2699v4 İşlemci",
+          "40GB NVME SSD Depolama",
+          "Limitsiz Trafik",
+          "Seçilebilir İşletim Sistemi", 
+          "DDoS Guard"
+        ]
+      },
+      {
         name: "VDS #3",
-        description: "Orta seviye projeler için",
+        description: "8GB DDR4 Ram, 4vCore İşlemci",
         monthlyPrice: 180,
         yearlyPrice: 1800,
         popular: true,
         features: [
-          "8GB DDR4 RAM",
-          "4vCore E5-2699v4 İşlemci", 
-          "60GB NVMe SSD Depolama",
+          "8GB DDR4 Ram", 
+          "4vCore E5-2699v4 İşlemci",
+          "60GB NVME SSD Depolama",
+          "Limitsiz Trafik",
+          "Seçilebilir İşletim Sistemi",
+          "DDoS Guard"
+        ]
+      },
+      {
+        name: "VDS #4",
+        description: "10GB DDR4 Ram, 5vCore İşlemci",
+        monthlyPrice: 200,
+        yearlyPrice: 2000,
+        popular: false,
+        features: [
+          "10GB DDR4 Ram",
+          "5vCore E5-2699v4 İşlemci",
+          "70GB NVME SSD Depolama",
+          "Limitsiz Trafik",
+          "Seçilebilir İşletim Sistemi",
+          "DDoS Guard"
+        ]
+      },
+      {
+        name: "VDS #5",
+        description: "12GB DDR4 Ram, 6vCore İşlemci", 
+        monthlyPrice: 220,
+        yearlyPrice: 2200,
+        popular: false,
+        features: [
+          "12GB DDR4 Ram",
+          "6vCore E5-2699v4 İşlemci",
+          "80GB NVME SSD Depolama",
+          "Limitsiz Trafik",
+          "Seçilebilir İşletim Sistemi",
+          "DDoS Guard"
+        ]
+      },
+      {
+        name: "VDS #6",
+        description: "14GB DDR4 Ram, 6vCore İşlemci",
+        monthlyPrice: 240,
+        yearlyPrice: 2400,
+        popular: false,
+        features: [
+          "14GB DDR4 Ram",
+          "6vCore E5-2699v4 İşlemci", 
+          "100GB NVME SSD Depolama",
           "Limitsiz Trafik",
           "Seçilebilir İşletim Sistemi",
           "DDoS Guard"
@@ -93,14 +153,74 @@ const PricingSection = () => {
       },
       {
         name: "VDS #7",
-        description: "Yüksek performans gereksinimleri",
+        description: "16GB DDR4 Ram, 8vCore İşlemci",
         monthlyPrice: 270,
         yearlyPrice: 2700,
         popular: false,
         features: [
-          "16GB DDR4 RAM",
+          "16GB DDR4 Ram",
           "8vCore E5-2699v4 İşlemci",
-          "100GB NVMe SSD Depolama", 
+          "100GB NVME SSD Depolama",
+          "Limitsiz Trafik", 
+          "Seçilebilir İşletim Sistemi",
+          "DDoS Guard"
+        ]
+      },
+      {
+        name: "VDS #8",
+        description: "24GB DDR4 Ram, 10vCore İşlemci",
+        monthlyPrice: 310,
+        yearlyPrice: 3100,
+        popular: false,
+        features: [
+          "24GB DDR4 Ram",
+          "10vCore E5-2699v4 İşlemci",
+          "120GB NVME SSD Depolama",
+          "Limitsiz Trafik",
+          "Seçilebilir İşletim Sistemi",
+          "DDoS Guard"
+        ]
+      },
+      {
+        name: "VDS #9",
+        description: "32GB DDR4 Ram, 12vCore İşlemci",
+        monthlyPrice: 360,
+        yearlyPrice: 3600,
+        popular: false,
+        features: [
+          "32GB DDR4 Ram",
+          "12vCore E5-2699v4 İşlemci", 
+          "150GB NVME SSD Depolama",
+          "Limitsiz Trafik",
+          "Seçilebilir İşletim Sistemi",
+          "DDoS Guard"
+        ]
+      },
+      {
+        name: "VDS #10",
+        description: "48GB DDR4 Ram, 12vCore İşlemci",
+        monthlyPrice: 540,
+        yearlyPrice: 5400,
+        popular: false,
+        features: [
+          "48GB DDR4 Ram",
+          "12vCore E5-2699v4 İşlemci",
+          "350GB NVME SSD Depolama",
+          "Limitsiz Trafik",
+          "Seçilebilir İşletim Sistemi",
+          "DDoS Guard"
+        ]
+      },
+      {
+        name: "VDS #11",
+        description: "64GB DDR4 Ram, 12vCore İşlemci",
+        monthlyPrice: 740,
+        yearlyPrice: 7400,
+        popular: false,
+        features: [
+          "64GB DDR4 Ram",
+          "12vCore E5-2699v4 İşlemci",
+          "500GB NVME SSD Depolama", 
           "Limitsiz Trafik",
           "Seçilebilir İşletim Sistemi",
           "DDoS Guard"
