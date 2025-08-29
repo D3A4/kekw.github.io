@@ -10,7 +10,7 @@ import sys
 from datetime import datetime
 
 # Backend URL from frontend/.env
-BACKEND_URL = "https://hostpixel.preview.emergentagent.com/api"
+BACKEND_URL = "https://multilang-host.preview.emergentagent.com/api"
 
 class LimithaneBackendTester:
     def __init__(self):
