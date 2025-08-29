@@ -33,14 +33,14 @@ const HeroSection = () => {
 
             <div className="flex flex-col sm:flex-row gap-4">
               <Button className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white px-8 py-4 text-lg rounded-lg transition-all duration-200 group">
-                Hemen Başla
+                {t('getStarted')}
                 <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
               </Button>
               <Button 
                 variant="outline" 
                 className="border-gray-600 text-gray-300 hover:text-white hover:border-gray-400 px-8 py-4 text-lg rounded-lg transition-all duration-200"
               >
-                Planları İncele
+                {t('viewPlans')}
               </Button>
             </div>
 
