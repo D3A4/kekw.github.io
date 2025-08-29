@@ -2,7 +2,7 @@ import React from "react";
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Toaster } from "./components/ui/toaster";
-import { AuthProvider } from "./contexts/AuthContext";
+import { LanguageProvider } from "./contexts/LanguageContext";
 import Header from "./components/Header";
 import HomePage from "./pages/HomePage";
 import Footer from "./components/Footer";
@@ -32,7 +32,7 @@ import Metin2 from "./pages/Metin2";
 
 function App() {
   return (
-    <AuthProvider>
+    <LanguageProvider>
       <div className="App">
         <BrowserRouter>
           <div className="min-h-screen bg-black text-white">
@@ -68,7 +68,7 @@ function App() {
           <Toaster />
         </BrowserRouter>
       </div>
-    </AuthProvider>
+    </LanguageProvider>
   );
 }
 
