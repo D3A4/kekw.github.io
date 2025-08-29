@@ -161,7 +161,7 @@ const resources = {
       corporateHosting: "Corporate Hosting",
       domain: "Domain",
       servers: "Servers",
-      vdsServer: "VDS Server",
+      vdsServer: "Virtual Server (VDS)",
       dedicatedServer: "Dedicated Server",
       performanceServer: "Performance Server",
       nestedServer: "Nested Server",
