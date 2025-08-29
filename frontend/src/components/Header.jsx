@@ -7,8 +7,7 @@ import LanguageSelector from "./LanguageSelector";
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null);
-  const [showAuthModal, setShowAuthModal] = useState(false);
-  const { user, logout, isAuthenticated } = useAuth();
+  const { t } = useLanguage();
 
   const navItems = [
     { title: "Ana Sayfa", href: "/" },
