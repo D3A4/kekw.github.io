@@ -180,17 +180,27 @@ const PricingSection = () => {
                     : "text-gray-400 hover:text-white"
                 }`}
               >
-                {t('webHosting')}
+                cPanel Hosting
               </button>
               <button
-                onClick={() => setSelectedCategory("vps")}
+                onClick={() => setSelectedCategory("vds")}
                 className={`px-6 py-2 rounded-md transition-all duration-200 ${
-                  selectedCategory === "vps"
+                  selectedCategory === "vds"
                     ? "bg-purple-600 text-white"
                     : "text-gray-400 hover:text-white"
                 }`}
               >
-                {t('vpsServer')}
+                VDS Sunucu
+              </button>
+              <button
+                onClick={() => setSelectedCategory("fivem")}
+                className={`px-6 py-2 rounded-md transition-all duration-200 ${
+                  selectedCategory === "fivem"
+                    ? "bg-purple-600 text-white"
+                    : "text-gray-400 hover:text-white"
+                }`}
+              >
+                FiveM Sunucu
               </button>
             </div>
           </div>
