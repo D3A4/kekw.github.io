@@ -9,55 +9,58 @@ import {
   Lock,
   TrendingUp
 } from "lucide-react";
+import { useLanguage } from "../contexts/LanguageContext";
 
 const FeaturesSection = () => {
+  const { t } = useLanguage();
+  
   const features = [
     {
       icon: Shield,
-      title: "DDoS Koruması",
-      description: "Gelişmiş DDoS saldırı koruması ile siteniz her zaman güvende.",
+      title: t('ddosProtection'),
+      description: t('ddosDescription'),
       color: "text-green-400"
     },
     {
       icon: Zap,
-      title: "Yüksek Performans",
-      description: "SSD diskler ve optimize edilmiş sunucular ile maksimum hız.",
+      title: t('highPerformance'),
+      description: t('performanceDescription'),
       color: "text-yellow-400"
     },
     {
       icon: Clock,
-      title: "%99.9 Uptime",
-      description: "Garantili çalışma süresi ile kesintisiz hizmet.",
+      title: t('uptime'),
+      description: t('uptimeDescription'),
       color: "text-blue-400"
     },
     {
       icon: HeadphonesIcon,
-      title: "7/24 Destek",
-      description: "Uzman ekibimiz her zaman yanınızda. Canlı destek mevcut.",
+      title: t('support247'),
+      description: t('supportDescription'),
       color: "text-purple-400"
     },
     {
       icon: Globe,
-      title: "Global CDN",
-      description: "Dünya çapında hızlı içerik dağıtımı ile global erişim.",
+      title: t('globalCdn'),
+      description: t('cdnDescription'),
       color: "text-cyan-400"
     },
     {
       icon: Database,
-      title: "Otomatik Yedekleme",
-      description: "Günlük otomatik yedekleme ile verileriniz güvende.",
+      title: t('autoBackup'),
+      description: t('backupDescription'),
       color: "text-orange-400"
     },
     {
       icon: Lock,
-      title: "Ücretsiz SSL",
-      description: "Tüm planlarımızda ücretsiz SSL sertifikası dahil.",
+      title: t('freeSSL'),
+      description: t('sslDescription'),
       color: "text-pink-400"
     },
     {
       icon: TrendingUp,
-      title: "Ölçeklenebilir",
-      description: "İhtiyacınıza göre kaynakları kolayca artırın veya azaltın.",
+      title: t('scalable'),
+      description: t('scalableDescription'),
       color: "text-indigo-400"
     }
   ];
@@ -67,11 +70,10 @@ const FeaturesSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
-            Neden <span className="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">Limithane?</span>
+            {t('featuresTitle').split(' ')[0]} <span className="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">{t('featuresTitle').split(' ').slice(1).join(' ')}</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Modern web hosting ihtiyaçlarınız için özel olarak tasarlanmış özellikler. 
-            Güvenlik, performans ve güvenilirlik bir arada.
+            {t('featuresSubtitle')}
           </p>
         </div>
 
@@ -100,29 +102,28 @@ const FeaturesSection = () => {
           <div className="grid lg:grid-cols-3 gap-8 items-center">
             <div className="lg:col-span-2">
               <h3 className="text-2xl font-bold text-white mb-4">
-                Özel İndirim Fırsatı
+                {t('specialOffer')}
               </h3>
               <p className="text-gray-300 mb-6">
-                İlk yıl için %50 indirim! Yeni müşterilerimize özel kampanya. 
-                Premium hosting hizmetlerini daha uygun fiyatlarla deneyimleyin.
+                {t('offerDescription')}
               </p>
               <div className="flex flex-wrap gap-4">
                 <div className="bg-green-600/20 text-green-400 px-4 py-2 rounded-lg border border-green-600/30">
-                  ✓ Ücretsiz Domain
+                  ✓ {t('freeDomain')}
                 </div>
                 <div className="bg-blue-600/20 text-blue-400 px-4 py-2 rounded-lg border border-blue-600/30">
-                  ✓ Ücretsiz SSL
+                  ✓ {t('freeSSL')}
                 </div>
                 <div className="bg-purple-600/20 text-purple-400 px-4 py-2 rounded-lg border border-purple-600/30">
-                  ✓ Ücretsiz Kurulum
+                  ✓ {t('freeSetup')}
                 </div>
               </div>
             </div>
             <div className="text-center lg:text-right">
               <div className="text-4xl font-bold text-white mb-2">%50</div>
-              <div className="text-purple-400 mb-4">İndirim</div>
+              <div className="text-purple-400 mb-4">{t('discount')}</div>
               <button className="bg-gradient-to-r from-purple-600 to-blue-600 text-white px-6 py-3 rounded-lg hover:from-purple-700 hover:to-blue-700 transition-all duration-200 font-semibold">
-                Kampanyayı Kullan
+                {t('useOffer')}
               </button>
             </div>
           </div>

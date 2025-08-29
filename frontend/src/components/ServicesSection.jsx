@@ -11,59 +11,62 @@ import {
   HardDrive,
   Wifi
 } from "lucide-react";
+import { useLanguage } from "../contexts/LanguageContext";
 
 const ServicesSection = () => {
+  const { t } = useLanguage();
+  
   const services = [
     {
       icon: Globe,
-      title: "Web Hosting",
-      description: "Hızlı ve güvenilir web hosting çözümleri. SSD diskler ve unlimited bandwidth ile.",
-      features: ["SSD Diskler", "Unlimited Bandwidth", "Free SSL", "cPanel Kontrol Paneli"],
+      title: t('webHosting'),
+      description: t('webHostingDesc'),
+      features: [t('ssdDisks'), t('unlimitedBandwidth'), t('freeSSL'), t('cpanelControl')],
       price: "₺29",
       priceUnit: "/ay",
       gradient: "from-blue-600 to-cyan-600"
     },
     {
       icon: Server,
-      title: "VPS Sunucu",
-      description: "Özel sanal sunucular ile tam kontrol. Root erişimi ve özelleştirilebilir yapılandırma.",
-      features: ["Root Erişimi", "SSD Storage", "Dedicated IP", "24/7 İzleme"],
+      title: t('vpsServer'),
+      description: t('vpsDesc'),
+      features: [t('rootAccess'), t('ssdStorage'), t('dedicatedIp'), t('monitoring247')],
       price: "₺99",
       priceUnit: "/ay",
       gradient: "from-purple-600 to-pink-600"
     },
     {
       icon: Cloud,
-      title: "Bulut Sunucu",
-      description: "Ölçeklenebilir bulut altyapısı. İhtiyacınıza göre kaynak artırım-azaltım.",
-      features: ["Auto Scaling", "Load Balancer", "Backup", "API Desteği"],
+      title: t('cloudServer'),
+      description: t('cloudDesc'),
+      features: [t('autoScaling'), t('loadBalancer'), t('backup'), t('apiSupport')],
       price: "₺149",
       priceUnit: "/ay",
       gradient: "from-green-600 to-teal-600"
     },
     {
       icon: Database,
-      title: "Veritabanı Hosting",
-      description: "MySQL, PostgreSQL ve MongoDB desteği. Yüksek performanslı veritabanı çözümleri.",
-      features: ["MySQL & PostgreSQL", "Daily Backup", "Monitoring", "High Availability"],
+      title: t('databaseHosting'),
+      description: t('databaseDesc'),
+      features: [t('mysqlPostgres'), t('dailyBackup'), t('monitoring'), t('highAvailability')],
       price: "₺79",
       priceUnit: "/ay",
       gradient: "from-orange-600 to-red-600"
     },
     {
       icon: Shield,
-      title: "nShield Güvenlik",
-      description: "Web uygulamalarınız için gelişmiş güvenlik duvarı ve DDoS koruması.",
-      features: ["DDoS Koruması", "Web Firewall", "Malware Tarama", "SSL Monitoring"],
+      title: t('securityTitle'),
+      description: t('securityDesc'),
+      features: [t('ddosProtection'), t('webFirewall'), t('malwareScan'), t('sslMonitoring')],
       price: "₺199",
       priceUnit: "/ay",
       gradient: "from-indigo-600 to-blue-600"
     },
     {
       icon: HardDrive,
-      title: "Dedike Sunucu",
-      description: "Tam performans için özel sunucular. Donanım üzerinde tam kontrol.",
-      features: ["Dedicated Hardware", "Full Root Access", "Custom OS", "Premium Support"],
+      title: t('dedicatedServer'),
+      description: t('dedicatedDesc'),
+      features: [t('dedicatedHardware'), t('fullRootAccess'), t('customOs'), t('premiumSupport')],
       price: "₺899",
       priceUnit: "/ay",
       gradient: "from-gray-600 to-gray-800"
@@ -75,11 +78,10 @@ const ServicesSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
-            Hosting <span className="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">Hizmetlerimiz</span>
+            {t('servicesTitle').split(' ').slice(0, -1).join(' ')} <span className="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">{t('servicesTitle').split(' ').slice(-1)[0]}</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            İşletmenizin büyümesi için ihtiyaç duyduğunuz tüm hosting çözümleri. 
-            Küçük bloglardan büyük e-ticaret sitelerine kadar her ihtiyaca uygun planlar.
+            {t('servicesSubtitle')}
           </p>
         </div>
 
@@ -111,7 +113,7 @@ const ServicesSection = () => {
                     <span className="text-gray-400">{service.priceUnit}</span>
                   </div>
                   <Button className={`w-full bg-gradient-to-r ${service.gradient} hover:opacity-90 text-white transition-all duration-200`}>
-                    Sipariş Ver
+                    {t('orderNow')}
                   </Button>
                 </div>
               </CardContent>
@@ -124,7 +126,7 @@ const ServicesSection = () => {
             variant="outline" 
             className="border-purple-600 text-purple-400 hover:bg-purple-600 hover:text-white px-8 py-3 text-lg rounded-lg transition-all duration-200"
           >
-            Tüm Planları Karşılaştır
+            {t('compareAllPlans')}
           </Button>
         </div>
       </div>
