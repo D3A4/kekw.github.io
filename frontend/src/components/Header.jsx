@@ -1,8 +1,8 @@
 import React, { useState } from "react";
-import { ChevronDown, Menu, X, User, LogOut, ShoppingCart } from "lucide-react";
+import { ChevronDown, Menu, X } from "lucide-react";
 import { Button } from "./ui/button";
-import { useAuth } from "../contexts/AuthContext";
-import AuthModal from "./AuthModal";
+import { useLanguage } from "../contexts/LanguageContext";
+import LanguageSelector from "./LanguageSelector";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
