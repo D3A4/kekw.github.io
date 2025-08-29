@@ -98,7 +98,7 @@ const Metin2 = () => {
 
   const features = [
     {
-      icon: Dragon,
+      icon: Mountain,
       title: "Metin2 Engine",
       description: "Orijinal Metin2 engine desteği"
     },
