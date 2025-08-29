@@ -14,20 +14,22 @@ import {
 import { useLanguage } from "../contexts/LanguageContext";
 
 const Footer = () => {
+  const { t } = useLanguage();
+  
   const footerSections = [
     {
-      title: "Hizmetler",
+      title: t('services'),
       links: [
-        { name: "Web Hosting", href: "/web-hosting" },
-        { name: "VPS Sunucu", href: "/vps" },
-        { name: "Bulut Sunucu", href: "/cloud" },
-        { name: "Dedike Sunucu", href: "/dedicated" },
+        { name: t('webHosting'), href: "/web-hosting" },
+        { name: t('vpsServer'), href: "/vps" },
+        { name: t('cloudServer'), href: "/cloud" },
+        { name: t('dedicatedServer'), href: "/dedicated" },
         { name: "Domain Kayıt", href: "/domain" },
-        { name: "SSL Sertifikası", href: "/ssl" }
+        { name: t('freeSSL'), href: "/ssl" }
       ]
     },
     {
-      title: "Destek",
+      title: t('support'),
       links: [
         { name: "Yardım Merkezi", href: "/help" },
         { name: "Canlı Destek", href: "/live-chat" },
@@ -38,7 +40,7 @@ const Footer = () => {
       ]
     },
     {
-      title: "Şirket",
+      title: t('company'),
       links: [
         { name: "Hakkımızda", href: "/about" },
         { name: "Kariyer", href: "/careers" },
@@ -49,7 +51,7 @@ const Footer = () => {
       ]
     },
     {
-      title: "Yasal",
+      title: t('legal'),
       links: [
         { name: "Hizmet Şartları", href: "/terms" },
         { name: "Gizlilik Politikası", href: "/privacy" },
