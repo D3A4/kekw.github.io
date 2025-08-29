@@ -228,9 +228,9 @@
 
 ## test_plan:
   current_focus:
+    - "Multi-language Support Implementation"
+    - "AI/Hologram Features Removal"
     - "Order Management System"
-    - "Update ₺0 Pricing Services"
-    - "Functional Buy Buttons"
   stuck_tasks: []
   test_all: false
   test_priority: "high_first"
