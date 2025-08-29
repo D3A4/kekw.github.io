@@ -1,30 +1,17 @@
 import React from "react";
-import ThreeDHero from "../components/ThreeDHero";
-import LiveServerStatus from "../components/LiveServerStatus";
-import InteractivePricing from "../components/InteractivePricing";
-import TurkeyDataCenterMap from "../components/TurkeyDataCenterMap";
+import HeroSection from "../components/HeroSection";
 import ServicesSection from "../components/ServicesSection";
 import FeaturesSection from "../components/FeaturesSection";
+import PricingSection from "../components/PricingSection";
 import TestimonialsSection from "../components/TestimonialsSection";
 
 const HomePage = () => {
   return (
     <div className="pt-20">
-      {/* 🚀 3D Hero Section */}
-      <ThreeDHero />
-      
-      {/* 📊 Live Server Status Dashboard */}
-      <LiveServerStatus />
-      
-      {/* 🧮 Interactive Pricing Calculator */}
-      <InteractivePricing />
-      
-      {/* 🗺️ Turkey Data Center Map */}
-      <TurkeyDataCenterMap />
-      
-      {/* Traditional Sections */}
+      <HeroSection />
       <ServicesSection />
       <FeaturesSection />
+      <PricingSection />
       <TestimonialsSection />
     </div>
   );
