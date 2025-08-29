@@ -34,6 +34,13 @@ const resources = {
       getStarted: "Hemen Başla",
       viewPlans: "Paketleri İncele",
       
+      // Hero Features
+      secure: "Güvenli",
+      sslCertificate: "SSL Sertifikası",
+      fast: "Hızlı",
+      global: "Global",
+      cdnSupport: "CDN Desteği",
+      
       // Features Section
       featuresTitle: "Neden Limithane?",
       featuresSubtitle: "Modern web hosting ihtiyaçlarınız için özel olarak tasarlanmış özellikler. Güvenlik, performans ve güvenilirlik bir arada.",
