@@ -12,7 +12,7 @@ const resources = {
       cpanelReseller: "cPanel Reseller",
       corporateHosting: "Kurumsal Hosting",
       domain: "Domain",
-      servers: "Sunucular",
+      servers: "Sanal Sunucular",
       vdsServer: "Sanal Sunucu (VDS)",
       dedicatedServer: "Kiralık Sunucu",
       performanceServer: "Performans Sunucu",
