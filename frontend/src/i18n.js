@@ -13,7 +13,7 @@ const resources = {
       corporateHosting: "Kurumsal Hosting",
       domain: "Domain",
       servers: "Sunucular",
-      vdsServer: "VDS Sunucu",
+      vdsServer: "Sanal Sunucu (VDS)",
       dedicatedServer: "Kiralık Sunucu",
       performanceServer: "Performans Sunucu",
       nestedServer: "Nested Sunucu",
