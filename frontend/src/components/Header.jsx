@@ -101,25 +101,28 @@ const Header = () => {
             ))}
           </nav>
 
-          {/* Right side - Language + Login */}
-          <div className="flex items-center space-x-4">
-            {/* Language Selector */}
-            <LanguageSelector />
+          {/* Right side - Language + Login + Mobile Menu */}
+          <div className="flex items-center space-x-2">
+            {/* Language Selector - Hidden on very small screens */}
+            <div className="hidden sm:block">
+              <LanguageSelector />
+            </div>
 
-            {/* Login Button */}
+            {/* Login Button - Smaller on mobile */}
             <Button
               onClick={handleWiseCPRedirect}
-              className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white px-6 py-2 rounded-lg transition-all duration-200"
+              className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white px-3 sm:px-6 py-2 text-sm sm:text-base rounded-lg transition-all duration-200"
             >
-              {t('loginRegister')}
+              <span className="hidden sm:inline">{t('loginRegister')}</span>
+              <span className="sm:hidden">Giriş</span>
             </Button>
 
             {/* Mobile Menu Toggle */}
             <button
-              className="lg:hidden text-white"
+              className="lg:hidden text-white p-2"
               onClick={() => setIsMenuOpen(!isMenuOpen)}
             >
-              {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+              {isMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </button>
           </div>
         </div>
