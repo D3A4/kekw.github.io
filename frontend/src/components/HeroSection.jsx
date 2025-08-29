@@ -4,6 +4,8 @@ import { ArrowRight, Shield, Zap, Globe } from "lucide-react";
 import { useLanguage } from "../contexts/LanguageContext";
 
 const HeroSection = () => {
+  const { t } = useLanguage();
+
   return (
     <section className="relative min-h-screen bg-gradient-to-br from-black via-gray-900 to-black flex items-center">
       {/* Background Pattern */}
