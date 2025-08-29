@@ -47,9 +47,9 @@ const HeroSection = () => {
             {/* Features */}
             <div className="grid grid-cols-3 gap-6 pt-8">
               {[
-                { icon: Shield, title: "Güvenli", desc: "SSL Sertifikası" },
-                { icon: Zap, title: "Hızlı", desc: "SSD Diskler" },
-                { icon: Globe, title: "Global", desc: "CDN Desteği" },
+                { icon: Shield, title: t('secure'), desc: t('sslCertificate') },
+                { icon: Zap, title: t('fast'), desc: t('ssdDisks') },
+                { icon: Globe, title: t('global'), desc: t('cdnSupport') },
               ].map((feature, idx) => (
                 <div key={idx} className="text-center group">
                   <div className="bg-gradient-to-br from-purple-600/20 to-blue-600/20 p-4 rounded-full w-16 h-16 mx-auto mb-3 group-hover:scale-110 transition-transform duration-200">
