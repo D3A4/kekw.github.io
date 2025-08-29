@@ -10,38 +10,38 @@ const Header = () => {
   const { t } = useLanguage();
 
   const navItems = [
-    { title: "Ana Sayfa", href: "/" },
+    { title: t('home'), href: "/" },
     {
-      title: "Web Hosting",
+      title: t('webHosting'),
       href: "/hosting",
       dropdown: [
-        { title: "cPanel Hosting", href: "/cpanel-hosting" },
-        { title: "cPanel Reseller", href: "/cpanel-reseller" },
-        { title: "Kurumsal Hosting", href: "/corporate-hosting" },
+        { title: t('cpanelHosting'), href: "/cpanel-hosting" },
+        { title: t('cpanelReseller'), href: "/cpanel-reseller" },
+        { title: t('corporateHosting'), href: "/corporate-hosting" },
       ],
     },
-    { title: "Alan Adı", href: "/domain" },
+    { title: t('domain'), href: "/domain" },
     {
-      title: "Sunucular",
+      title: t('servers'),
       href: "/servers",
       dropdown: [
-        { title: "VDS Sunucu", href: "/vds" },
-        { title: "Dedicated Server", href: "/dedicated-server" },
-        { title: "Performance Server", href: "/performance-server" },
-        { title: "Nested Server", href: "/nested-server" },
-        { title: "Storage Server", href: "/storage-server" },
+        { title: t('vdsServer'), href: "/vds" },
+        { title: t('dedicatedServer'), href: "/dedicated-server" },
+        { title: t('performanceServer'), href: "/performance-server" },
+        { title: t('nestedServer'), href: "/nested-server" },
+        { title: t('storageServer'), href: "/storage-server" },
       ],
     },
     {
-      title: "Oyun Sunucuları", 
+      title: t('gameServers'), 
       href: "/game-servers",
       dropdown: [
-        { title: "Minecraft", href: "/minecraft" },
-        { title: "FiveM", href: "/fivem" },
-        { title: "Ark Survival", href: "/ark" },
-        { title: "MTA San Andreas", href: "/mta" },
-        { title: "Knight Online", href: "/knight-online" },
-        { title: "Metin2", href: "/metin2" },
+        { title: t('minecraft'), href: "/minecraft" },
+        { title: t('fivem'), href: "/fivem" },
+        { title: t('ark'), href: "/ark" },
+        { title: t('mta'), href: "/mta" },
+        { title: t('knightOnline'), href: "/knight-online" },
+        { title: t('metin2'), href: "/metin2" },
       ],
     },
   ];
