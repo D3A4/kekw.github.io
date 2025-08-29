@@ -28,9 +28,9 @@ const ServicesSection = () => {
     },
     {
       icon: Server,
-      title: t('vpsServer'),
-      description: t('vpsDesc'),
-      features: [t('rootAccess'), t('ssdStorage'), "DDoS Guard", t('monitoring247')],
+      title: "Sanal Sunucu (VDS)",
+      description: "SSD destekli altyapı, esnek kaynak yönetimi ve tam kontrol imkanıyla projelerinizi güvenle barındırın.",
+      features: ["E5-2699v4 İşlemci", "DDR4 RAM", "NVMe SSD Depolama", "DDoS Guard"],
       price: "₺140",
       priceUnit: "/ay",
       gradient: "from-purple-600 to-pink-600"
@@ -39,7 +39,7 @@ const ServicesSection = () => {
       icon: Cloud,
       title: "FiveM Sunucu",
       description: "GTA V roleplay deneyimi için optimize edilmiş sunucular. Yüksek FPS ve düşük ping garantisi.",
-      features: ["E5-2699v4 İşlemci", "NVMe SSD", "GTA V Optimize", t('ddosProtection')],
+      features: ["E5-2699v4 İşlemci", "NVMe SSD", "GTA V Optimize", "DDoS Guard"],
       price: "₺140",
       priceUnit: "/ay",
       gradient: "from-green-600 to-teal-600"
@@ -48,26 +48,26 @@ const ServicesSection = () => {
       icon: Database,
       title: "Minecraft Sunucu",
       description: "Minecraft sunucuları için özel optimize edilmiş altyapı. Mod desteği ve kolay yönetim.",
-      features: ["E5-2699v4 İşlemci", "NVMe M2 SSD", t('unlimitedBandwidth'), t('ddosProtection')],
-      price: "₺120",
+      features: ["E5-2699v4 İşlemci", "NVMe M2 SSD", "Limitsiz Trafik", "DDoS Guard"],
+      price: "₺160",
       priceUnit: "/ay",
       gradient: "from-orange-600 to-red-600"
     },
     {
       icon: Shield,
-      title: "Performans VDS",
-      description: "Yüksek performans gereksinimleri için güçlendirilmiş VDS sunucuları.",
-      features: ["Yüksek CPU Gücü", "NVMe SSD", "Esnek Kaynak", t('premiumSupport')],
-      price: "₺270",
+      title: "ARK Sunucu",
+      description: "ARK Survival Evolved için optimize edilmiş sunucular. Büyük haritalar ve yüksek performans.",
+      features: ["E5-2699v4 İşlemci", "NVMe SSD", "ARK Optimize", "DDoS Guard"],
+      price: "₺180",
       priceUnit: "/ay",
       gradient: "from-indigo-600 to-blue-600"
     },
     {
       icon: HardDrive,
-      title: t('dedicatedServer'),
-      description: t('dedicatedDesc'),
-      features: [t('dedicatedHardware'), t('fullRootAccess'), t('customOs'), t('premiumSupport')],
-      price: "₺899",
+      title: "Performans VDS",
+      description: "Yüksek işlem gücü ile yoğun trafiğe sahip projeleriniz için maksimum performans sağlayan VDS çözümleri.",
+      features: ["Yüksek CPU Gücü", "NVMe SSD", "Esnek Kaynak", "Premium Support"],
+      price: "₺270",
       priceUnit: "/ay",
       gradient: "from-gray-600 to-gray-800"
     }
