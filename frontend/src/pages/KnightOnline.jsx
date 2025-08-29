@@ -2,134 +2,175 @@ import React from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../components/ui/card";
 import { Button } from "../components/ui/button";
 import { Badge } from "../components/ui/badge";
-import { Check, Gamepad2, Users, Sword, Shield, Crown } from "lucide-react";
+import { Check, Sword, Users, Shield, Zap, Crown } from "lucide-react";
 
 const KnightOnline = () => {
   const plans = [
     {
       name: "Knight Başlangıç",
-      description: "Küçük klalar için",
-      price: "0",
-      yearlyPrice: "0",
-      maxPlayers: "100",
+      description: "Küçük sunucular için",
+      price: "119",
+      yearlyPrice: "1190",
+      maxPlayers: "300",
       popular: false,
       specs: {
         ram: "4 GB RAM",
         cpu: "4 vCPU",
-        storage: "25 GB SSD",
-        slots: "100 Slot"
+        storage: "30 GB SSD",
+        slots: "300 Slot"
       },
       features: [
         "4 GB RAM",
         "4 vCPU Cores",
-        "25 GB SSD Storage",
-        "100 Player Slots",
+        "30 GB SSD Storage",
+        "300 Player Slots",
         "DDoS Koruması",
         "Otomatik Yedekleme",
         "KO Control Panel",
-        "Item Mall System",
-        "MySQL Database",
-        "7/24 E-posta Desteği"
+        "Premium Zone",
+        "Event System",
+        "7/24 E-posta Desteği",
+        "Anti-Cheat System"
       ]
     },
     {
       name: "Knight Profesyonel",
-      description: "Orta boyutlu sunucular",
-      price: "0",
-      yearlyPrice: "0",
-      maxPlayers: "300",
+      description: "Orta büyüklükteki sunucular",
+      price: "219",
+      yearlyPrice: "2190",
+      maxPlayers: "500",
       popular: true,
       specs: {
         ram: "8 GB RAM",
         cpu: "6 vCPU",
-        storage: "50 GB SSD",
-        slots: "300 Slot"
+        storage: "60 GB SSD",
+        slots: "500 Slot"
       },
       features: [
         "8 GB RAM",
         "6 vCPU Cores",
-        "50 GB SSD Storage",
-        "300 Player Slots",
+        "60 GB SSD Storage",
+        "500 Player Slots",
         "Advanced DDoS Protection",
         "Saatlik Yedekleme",
         "Premium Control Panel",
-        "Advanced Item Mall",
-        "Multiple MySQL DBs",
+        "Premium Zone",
+        "Advanced Event System",
         "7/24 Canlı Destek",
-        "Custom Events",
-        "Web Panel Integration",
-        "PK System"
+        "Custom Features",
+        "Web Panel",
+        "Player Statistics",
+        "Guild System"
       ]
     },
     {
-      name: "Knight Empire",
-      description: "Büyük imparatorluklar",
-      price: "0",
-      yearlyPrice: "0",
-      maxPlayers: "500+",
+      name: "Knight Enterprise",
+      description: "Büyük topluluklar için",
+      price: "399",
+      yearlyPrice: "3990",
+      maxPlayers: "1000+",
       popular: false,
       specs: {
         ram: "16 GB RAM",
         cpu: "12 vCPU",
-        storage: "100 GB SSD",
-        slots: "500+ Slot"
+        storage: "120 GB SSD",
+        slots: "1000+ Slot"
       },
       features: [
         "16 GB RAM",
         "12 vCPU Cores",
-        "100 GB SSD Storage",
-        "500+ Player Slots",
+        "120 GB SSD Storage",
+        "1000+ Player Slots",
         "Enterprise DDoS Protection",
         "Gerçek Zamanlı Yedekleme",
         "White-Label Panel",
-        "Professional Item Mall",
-        "Dedicated MySQL Cluster",
+        "Premium Zone",
+        "Multi-Server Support",
         "7/24 VIP Destek",
         "Custom Development",
-        "Advanced Web Panel",
-        "Clan War System",
-        "Tournament System",
-        "Performance Monitoring"
+        "Full Admin Access",
+        "Load Balancing",
+        "Priority Support",
+        "Advanced Analytics"
       ]
     }
   ];
 
   const features = [
     {
-      icon: Gamepad2,
-      title: "KO Optimized",
-      description: "Knight Online için özel optimize edilmiş"
+      icon: Sword,
+      title: "Knight Online",
+      description: "KO için özel optimize edilmiş sunucular"
     },
     {
       icon: Users,
-      title: "Clan System",
-      description: "Klan savaşları için hazır altyapı"
-    },
-    {
-      icon: Sword,
-      title: "PvP Ready",
-      description: "Player vs Player savaş sistemi"
-    },
-    {
-      icon: Shield,
-      title: "Anti-Hack",
-      description: "Gelişmiş anti-hack koruması"
+      title: "Mass PvP",
+      description: "Binlerce oyuncu desteği"
     },
     {
       icon: Crown,
-      title: "CZ System",
-      description: "Chaos Zone savaş alanları"
+      title: "Nation War",
+      description: "Epic millet savaşları"
+    },
+    {
+      icon: Shield,
+      title: "Anti-Cheat",
+      description: "Gelişmiş hile koruma sistemi"
+    },
+    {
+      icon: Zap,
+      title: "High Performance",
+      description: "Yüksek performans ve stabilite"
     }
   ];
 
-  const versions = [
-    "1298 Helix",
-    "1299 Beramus",
-    "1330 Myzt",
-    "2047 Ultima",
-    "2108 Aegis",
-    "2298 New Age",
-    "Custom Versions"
+  const classes = [
+    "Warrior (Savaşçı)",
+    "Rogue (Hırsız)",
+    "Priest (Rahip)",
+    "Mage (Büyücü)",
+    "Berserker",
+    "Hunter (Avcı)",
+    "Shadow Knight",
+    "Blade Master",
+    "Kunoichi",
+    "Dark Knight"
+  ];
+
+  const features_ko = [
+    "Premium Zone",
+    "Chaos Dungeon",
+    "Ronark Land",
+    "Eslant",
+    "Moradon",
+    "El Morad Castle",
+    "Karus Castle",
+    "Bifrost Bridge",
+    "Nation War",
+    "Castle Siege War",
+    "Lunar War",
+    "Juraid Mountain",
+    "Forgotten Temple",
+    "Border Defense War",
+    "Bowl Event"
+  ];
+
+  const items = [
+    "Rogue Weapons",
+    "Warrior Weapons", 
+    "Priest Items",
+    "Mage Staff",
+    "Unique Items",
+    "Premium Items",
+    "Shell Items",
+    "Accessory Items",
+    "Gem Items",
+    "Scrolls & Potions",
+    "Mount Items",
+    "Costume Items",
+    "King Items",
+    "Chaos Items",
+    "Event Items"
   ];
 
   return (
@@ -139,11 +180,11 @@ const KnightOnline = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h1 className="text-4xl lg:text-6xl font-bold mb-6">
-              Knight Online <span className="bg-gradient-to-r from-yellow-400 to-orange-400 bg-clip-text text-transparent">Server</span>
+              Knight Online <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">Server</span>
             </h1>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-              Efsanevi MMORPG geri döndü! Knight Online özel sunucunuz ile 
-              klan savaşları, PvP aksiyonu ve nostalji dolu maceralar.
+              Efsanevi Knight Online sunucunuzu oluşturun! Nation War, Premium Zone, 
+              Castle Siege ve daha fazlası için optimize edilmiş hosting çözümleri.
             </p>
           </div>
 
@@ -151,8 +192,8 @@ const KnightOnline = () => {
           <div className="grid md:grid-cols-3 lg:grid-cols-5 gap-6 mb-16">
             {features.map((feature, idx) => (
               <div key={idx} className="text-center group">
-                <div className="bg-gradient-to-br from-yellow-600/20 to-orange-600/20 p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform duration-200">
-                  <feature.icon className="w-8 h-8 text-yellow-400 mx-auto" />
+                <div className="bg-gradient-to-br from-blue-600/20 to-purple-600/20 p-4 rounded-full w-16 h-16 mx-auto mb-4 group-hover:scale-110 transition-transform duration-200">
+                  <feature.icon className="w-8 h-8 text-blue-400 mx-auto" />
                 </div>
                 <h3 className="font-semibold text-white mb-2">{feature.title}</h3>
                 <p className="text-sm text-gray-400">{feature.description}</p>
@@ -167,10 +208,10 @@ const KnightOnline = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-white mb-6">
-              Knight Online <span className="text-yellow-400">Hosting Planları</span>
+              Knight Online <span className="text-blue-400">Hosting Planları</span>
             </h2>
             <p className="text-xl text-gray-300">
-              Büyük klan savaşları için güçlü sunucu altyapısı
+              Epic maceraların başladığı yer - güçlü KO sunucu çözümleri
             </p>
           </div>
 
@@ -179,12 +220,12 @@ const KnightOnline = () => {
               <Card
                 key={idx}
                 className={`relative bg-gray-900/50 border-gray-700 hover:border-gray-600 transition-all duration-300 group ${
-                  plan.popular ? "scale-105 border-yellow-500" : "hover:scale-105"
+                  plan.popular ? "scale-105 border-blue-500" : "hover:scale-105"
                 }`}
               >
                 {plan.popular && (
                   <div className="absolute -top-4 left-1/2 transform -translate-x-1/2">
-                    <Badge className="bg-gradient-to-r from-yellow-600 to-orange-600 text-white px-4 py-1">
+                    <Badge className="bg-gradient-to-r from-blue-600 to-purple-600 text-white px-4 py-1">
                       En Popüler
                     </Badge>
                   </div>
@@ -196,14 +237,30 @@ const KnightOnline = () => {
                     {plan.description}
                   </CardDescription>
                   <div className="py-4">
-                    <div className="text-4xl font-bold text-white mb-2">Fiyat Belirlenecek</div>
-                    <div className="text-sm text-gray-400">Yakında açıklanacak</div>
+                    <span className="text-4xl font-bold text-white">₺{plan.price}</span>
+                    <span className="text-gray-400">/ay</span>
                   </div>
 
                   {/* Player Count */}
-                  <div className="bg-yellow-600/20 rounded-lg p-3 mb-4">
-                    <div className="text-2xl font-bold text-yellow-400">{plan.maxPlayers}</div>
+                  <div className="bg-blue-600/20 rounded-lg p-3 mb-4">
+                    <div className="text-2xl font-bold text-blue-400">{plan.maxPlayers}</div>
                     <div className="text-sm text-gray-300">Max Oyuncu</div>
+                  </div>
+
+                  {/* Specs Overview */}
+                  <div className="bg-gray-800/50 rounded-lg p-4 space-y-2 text-sm">
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">RAM:</span>
+                      <span className="text-blue-400">{plan.specs.ram}</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">CPU:</span>
+                      <span className="text-purple-400">{plan.specs.cpu}</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">Storage:</span>
+                      <span className="text-green-400">{plan.specs.storage}</span>
+                    </div>
                   </div>
                 </CardHeader>
 
@@ -220,7 +277,7 @@ const KnightOnline = () => {
                   <Button
                     className={`w-full transition-all duration-200 ${
                       plan.popular
-                        ? "bg-gradient-to-r from-yellow-600 to-orange-600 hover:from-yellow-700 hover:to-orange-700 text-white"
+                        ? "bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white"
                         : "bg-gray-800 hover:bg-gray-700 text-white border border-gray-700 hover:border-gray-600"
                     }`}
                   >
@@ -233,21 +290,21 @@ const KnightOnline = () => {
         </div>
       </section>
 
-      {/* Versions */}
+      {/* Character Classes */}
       <section className="py-20 bg-gradient-to-b from-black to-gray-900">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-white mb-6">Desteklenen Versiyonlar</h2>
+            <h2 className="text-4xl font-bold text-white mb-6">Karakter Sınıfları</h2>
             <p className="text-xl text-gray-300">
-              Popüler Knight Online versiyonları
+              Tüm Knight Online karakter sınıfları tam destek
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-            {versions.map((version, idx) => (
-              <div key={idx} className="bg-gray-900/50 border border-gray-700 rounded-lg p-4 text-center hover:border-yellow-500 transition-all duration-300 group">
-                <div className="text-white font-medium group-hover:text-yellow-400 transition-colors">
-                  {version}
+          <div className="grid md:grid-cols-2 lg:grid-cols-5 gap-4">
+            {classes.map((cls, idx) => (
+              <div key={idx} className="bg-gray-900/50 border border-gray-700 rounded-lg p-4 text-center hover:border-blue-500 transition-all duration-300 group">
+                <div className="text-white font-medium group-hover:text-blue-400 transition-colors">
+                  {cls}
                 </div>
               </div>
             ))}
@@ -255,7 +312,51 @@ const KnightOnline = () => {
         </div>
       </section>
 
-      {/* Features */}
+      {/* Game Features */}
+      <section className="py-20 bg-gradient-to-b from-gray-900 to-black">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-white mb-6">Oyun Özellikleri</h2>
+            <p className="text-xl text-gray-300">
+              Knight Online'ın tüm efsanevi özellikleri
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
+            {features_ko.map((feature, idx) => (
+              <div key={idx} className="bg-gray-900/50 border border-gray-700 rounded-lg p-4 text-center hover:border-purple-500 transition-all duration-300 group">
+                <div className="text-white font-medium group-hover:text-purple-400 transition-colors text-sm">
+                  {feature}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Items & Equipment */}
+      <section className="py-20 bg-gradient-to-b from-black to-gray-900">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-white mb-6">Item Sistemleri</h2>
+            <p className="text-xl text-gray-300">
+              Tam item desteği ve custom eşya sistemleri
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
+            {items.map((item, idx) => (
+              <div key={idx} className="bg-gray-900/50 border border-gray-700 rounded-lg p-4 text-center hover:border-yellow-500 transition-all duration-300 group">
+                <div className="text-white font-medium group-hover:text-yellow-400 transition-colors text-sm">
+                  {item}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Server Features */}
       <section className="py-20 bg-gradient-to-b from-gray-900 to-black">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
@@ -265,28 +366,28 @@ const KnightOnline = () => {
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
             {[
               {
-                title: "PvP System",
-                items: ["Clan War System", "Player Killing", "Chaos Zone", "Tournament System", "Ranking System"]
+                title: "Game Systems",
+                items: ["Nation War System", "Castle Siege Wars", "Premium Zone", "Chaos Dungeon", "Event Management"]
               },
               {
-                title: "Economy",
-                items: ["Item Mall", "Trade System", "Auction House", "Premium Items", "Currency System"]
-              },
-              {
-                title: "Management",
-                items: ["Admin Panel", "GM Tools", "Player Management", "Ban System", "Log Viewer"]
-              },
-              {
-                title: "Events",
-                items: ["Scheduled Events", "Boss Raids", "Special Quests", "Holiday Events", "Custom Events"]
+                title: "Performance",
+                items: ["High Player Capacity", "Optimized Database", "Memory Management", "Network Optimization", "Lag-Free Experience"]
               },
               {
                 title: "Security",
-                items: ["Anti-Hack Protection", "DDoS Protection", "Speed Hack Detection", "Memory Protection", "Secure Login"]
+                items: ["Advanced Anti-Cheat", "DDoS Protection", "Player Verification", "Admin Tools", "Exploit Protection"]
+              },
+              {
+                title: "Administration",
+                items: ["Web Control Panel", "Player Management", "Item Management", "Event Control", "Statistics Panel"]
+              },
+              {
+                title: "Customization",
+                items: ["Custom Items", "Custom Events", "Rate Configuration", "Drop Settings", "Experience Rates"]
               },
               {
                 title: "Support",
-                items: ["24/7 Turkish Support", "Setup Assistance", "Custom Development", "Migration Help", "Community Support"]
+                items: ["24/7 Turkish Support", "Server Setup", "Database Management", "Performance Tuning", "Technical Support"]
               }
             ].map((feature, idx) => (
               <div key={idx} className="bg-gray-900/50 border border-gray-700 rounded-lg p-6">
