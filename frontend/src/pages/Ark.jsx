@@ -2,138 +2,160 @@ import React from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../components/ui/card";
 import { Button } from "../components/ui/button";
 import { Badge } from "../components/ui/badge";
-import { Check, Gamepad2, Users, Zap, Shield, Settings } from "lucide-react";
+import { Check, Shield, Users, Mountain, Zap, Server } from "lucide-react";
 
 const Ark = () => {
   const plans = [
     {
-      name: "ARK Başlangıç",
-      description: "Küçük kabileler için",
-      price: "0",
-      yearlyPrice: "0",
-      maxPlayers: "10",
+      name: "Ark Başlangıç",
+      description: "Küçük kabile sunucuları için",
+      price: "199",
+      yearlyPrice: "1990",
+      maxPlayers: "20",
       popular: false,
       specs: {
         ram: "8 GB RAM",
         cpu: "4 vCPU",
         storage: "50 GB SSD",
-        slots: "10 Slot"
+        slots: "20 Slot"
       },
       features: [
         "8 GB RAM",
         "4 vCPU Cores",
         "50 GB SSD Storage",
-        "10 Player Slots",
-        "The Island Map",
+        "20 Player Slots",
         "DDoS Koruması",
         "Otomatik Yedekleme",
-        "ARK Control Panel",
+        "Ark Control Panel",
         "Mod Support",
-        "7/24 E-posta Desteği"
+        "Custom Maps",
+        "7/24 E-posta Desteği",
+        "Steam Workshop Integration"
       ]
     },
     {
-      name: "ARK Profesyonel",
-      description: "Orta boyutlu sunucular",
-      price: "0",
-      yearlyPrice: "0",
-      maxPlayers: "25",
+      name: "Ark Profesyonel",
+      description: "Orta boyutlu sunucular için",
+      price: "349",
+      yearlyPrice: "3490",
+      maxPlayers: "50",
       popular: true,
       specs: {
         ram: "16 GB RAM",
         cpu: "6 vCPU",
         storage: "100 GB SSD",
-        slots: "25 Slot"
+        slots: "50 Slot"
       },
       features: [
         "16 GB RAM",
         "6 vCPU Cores",
         "100 GB SSD Storage",
-        "25 Player Slots",
-        "All Official Maps",
+        "50 Player Slots",
         "Advanced DDoS Protection",
         "Saatlik Yedekleme",
         "Premium Control Panel",
-        "Steam Workshop Mods",
+        "Advanced Mod Manager",
+        "Multiple Maps",
         "7/24 Canlı Destek",
-        "Custom Settings",
-        "FTP Access"
+        "Custom Configuration",
+        "FTP/SFTP Access",
+        "Performance Monitoring",
+        "Tribe Management"
       ]
     },
     {
-      name: "ARK Network",
-      description: "Büyük topluluklar",
-      price: "0",
-      yearlyPrice: "0",
-      maxPlayers: "50+",
+      name: "Ark Enterprise",
+      description: "Büyük topluluklar için",
+      price: "599",
+      yearlyPrice: "5990",
+      maxPlayers: "100+",
       popular: false,
       specs: {
         ram: "32 GB RAM",
         cpu: "12 vCPU",
         storage: "200 GB SSD",
-        slots: "50+ Slot"
+        slots: "100+ Slot"
       },
       features: [
         "32 GB RAM",
         "12 vCPU Cores",
         "200 GB SSD Storage",
-        "50+ Player Slots",
-        "All DLC Maps Included",
+        "100+ Player Slots",
         "Enterprise DDoS Protection",
         "Gerçek Zamanlı Yedekleme",
         "White-Label Panel",
-        "Unlimited Steam Workshop",
+        "Cluster Management",
+        "Multiple Server Support",
         "7/24 VIP Destek",
-        "Cluster Support",
-        "Full FTP/SFTP Access",
-        "Custom Plugin Support",
-        "Performance Monitoring"
+        "Custom Development",
+        "Full Admin Access",
+        "Advanced Analytics",
+        "Priority Support",
+        "Dedicated Resources"
       ]
     }
   ];
 
   const features = [
     {
-      icon: Gamepad2,
-      title: "ARK Optimized",
-      description: "ARK için özel optimize edilmiş sunucular"
+      icon: Mountain,
+      title: "Survival Optimized",
+      description: "Ark survival oyunu için optimize edilmiş"
     },
     {
       icon: Users,
-      title: "Tribe Ready",
-      description: "Kabile sistemi için hazır altyapı"
-    },
-    {
-      icon: Settings,
-      title: "Custom Settings",
-      description: "Detaylı sunucu ayarları"
+      title: "Tribe Support",
+      description: "Kabile sistemi ve grup yönetimi"
     },
     {
       icon: Shield,
-      title: "Anti-Grief",
-      description: "Griefing koruması"
+      title: "PvP/PvE Modes",
+      description: "Çoklu oyun modu desteği"
+    },
+    {
+      icon: Server,
+      title: "Cluster Support",
+      description: "Çoklu sunucu küme yönetimi"
     },
     {
       icon: Zap,
       title: "High Performance",
-      description: "Yüksek FPS ve düşük lag"
+      description: "Yüksek performans ve stabilite"
     }
   ];
 
   const maps = [
-    "The Island",
-    "The Center",
+    "The Island (Default)",
     "Scorched Earth",
-    "Ragnarok",
-    "Aberration",
+    "Aberration", 
     "Extinction",
+    "Genesis Part 1",
+    "Genesis Part 2",
+    "Ragnarok",
     "Valguero",
-    "Genesis: Part 1",
     "Crystal Isles",
-    "Genesis: Part 2",
     "Lost Island",
     "Fjordur",
+    "The Center",
     "Custom Maps"
+  ];
+
+  const mods = [
+    "Structures Plus (S+)",
+    "Awesome SpyGlass",
+    "Classic Flyers",
+    "Dino Storage v2",
+    "Ark Advance 10",
+    "Ultra Stacks",
+    "Death Helper",
+    "Automated Ark",
+    "Super Structures",
+    "Eco's RP Decor",
+    "Additional Creatures",
+    "Primal Fear",
+    "Annunaki Genesis",
+    "ARK Additions",
+    "Primitive Plus"
   ];
 
   return (
@@ -143,11 +165,11 @@ const Ark = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h1 className="text-4xl lg:text-6xl font-bold mb-6">
-              ARK <span className="bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent">Server</span>
+              ARK: Survival Evolved <span className="bg-gradient-to-r from-green-400 to-blue-400 bg-clip-text text-transparent">Server</span>
             </h1>
             <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-              Efsanevi dinozor macerası! ARK: Survival Evolved sunucunuzu kurun. 
-              Tüm DLC haritaları, mod desteği ve optimize edilmiş performans.
+              Kendi Ark survival sunucunuzu oluşturun! Dinozorlar, kabileler ve hayatta kalma maceraları için 
+              optimize edilmiş hosting çözümleri.
             </p>
           </div>
 
@@ -171,10 +193,10 @@ const Ark = () => {
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-white mb-6">
-              ARK <span className="text-green-400">Hosting Planları</span>
+              Ark <span className="text-green-400">Hosting Planları</span>
             </h2>
             <p className="text-xl text-gray-300">
-              Dinozor dünyasında hayatta kalma mücadelesi için optimize edilmiş sunucular
+              Survival maceralarınız için güçlü ve kararlı sunucu çözümleri
             </p>
           </div>
 
@@ -200,14 +222,30 @@ const Ark = () => {
                     {plan.description}
                   </CardDescription>
                   <div className="py-4">
-                    <div className="text-4xl font-bold text-white mb-2">Fiyat Belirlenecek</div>
-                    <div className="text-sm text-gray-400">Yakında açıklanacak</div>
+                    <span className="text-4xl font-bold text-white">₺{plan.price}</span>
+                    <span className="text-gray-400">/ay</span>
                   </div>
 
                   {/* Player Count */}
                   <div className="bg-green-600/20 rounded-lg p-3 mb-4">
                     <div className="text-2xl font-bold text-green-400">{plan.maxPlayers}</div>
                     <div className="text-sm text-gray-300">Max Oyuncu</div>
+                  </div>
+
+                  {/* Specs Overview */}
+                  <div className="bg-gray-800/50 rounded-lg p-4 space-y-2 text-sm">
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">RAM:</span>
+                      <span className="text-blue-400">{plan.specs.ram}</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">CPU:</span>
+                      <span className="text-purple-400">{plan.specs.cpu}</span>
+                    </div>
+                    <div className="flex justify-between">
+                      <span className="text-gray-400">Storage:</span>
+                      <span className="text-green-400">{plan.specs.storage}</span>
+                    </div>
                   </div>
                 </CardHeader>
 
@@ -237,13 +275,13 @@ const Ark = () => {
         </div>
       </section>
 
-      {/* Maps */}
+      {/* Supported Maps */}
       <section className="py-20 bg-gradient-to-b from-black to-gray-900">
         <div className="container mx-auto px-4">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-white mb-6">Desteklenen Haritalar</h2>
             <p className="text-xl text-gray-300">
-              Tüm resmi haritalar ve DLC'ler dahil
+              Tüm popüler Ark haritaları ve DLC desteği
             </p>
           </div>
 
@@ -253,6 +291,78 @@ const Ark = () => {
                 <div className="text-white font-medium group-hover:text-green-400 transition-colors">
                   {map}
                 </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Popular Mods */}
+      <section className="py-20 bg-gradient-to-b from-gray-900 to-black">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-white mb-6">Popüler Modlar</h2>
+            <p className="text-xl text-gray-300">
+              Tek tıkla kurulum yapabileceğiniz en popüler Ark modları
+            </p>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-4">
+            {mods.map((mod, idx) => (
+              <div key={idx} className="bg-gray-900/50 border border-gray-700 rounded-lg p-4 text-center hover:border-blue-500 transition-all duration-300 group">
+                <div className="text-white font-medium group-hover:text-blue-400 transition-colors text-sm">
+                  {mod}
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Features */}
+      <section className="py-20 bg-gradient-to-b from-black to-gray-900">
+        <div className="container mx-auto px-4">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-bold text-white mb-6">Sunucu Özellikleri</h2>
+          </div>
+
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+            {[
+              {
+                title: "Game Features",
+                items: ["Taming Multipliers", "Breeding Settings", "Resource Gathering", "XP Multipliers", "Custom Rates"]
+              },
+              {
+                title: "Administration",
+                items: ["Admin Controls", "Player Management", "Tribe Management", "Structure Management", "Whitelist System"]
+              },
+              {
+                title: "Performance",
+                items: ["Optimized Settings", "Memory Management", "CPU Optimization", "Network Optimization", "Lag Prevention"]
+              },
+              {
+                title: "Customization",
+                items: ["Custom Configurations", "Mod Support", "Map Selection", "Event Scheduling", "Custom Spawns"]
+              },
+              {
+                title: "Backup & Security",
+                items: ["Automated Backups", "World Save Protection", "Anti-Cheat System", "Player Verification", "Data Recovery"]
+              },
+              {
+                title: "Support",
+                items: ["24/7 Turkish Support", "Server Setup", "Mod Installation", "Performance Tuning", "Technical Assistance"]
+              }
+            ].map((feature, idx) => (
+              <div key={idx} className="bg-gray-900/50 border border-gray-700 rounded-lg p-6">
+                <h3 className="text-lg font-semibold text-white mb-4">{feature.title}</h3>
+                <ul className="space-y-2">
+                  {feature.items.map((item, itemIdx) => (
+                    <li key={itemIdx} className="text-gray-300 flex items-center text-sm">
+                      <Check className="w-4 h-4 text-green-400 mr-3 flex-shrink-0" />
+                      {item}
+                    </li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>

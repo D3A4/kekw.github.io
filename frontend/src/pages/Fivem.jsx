@@ -9,8 +9,8 @@ const Fivem = () => {
     {
       name: "FiveM Başlangıç",
       description: "Küçük topluluklar için",
-      price: "0",
-      yearlyPrice: "0",
+      price: "129",
+      yearlyPrice: "1290",
       maxPlayers: "16",
       popular: false,
       specs: {
@@ -36,8 +36,8 @@ const Fivem = () => {
     {
       name: "FiveM Profesyonel",
       description: "Orta boyutlu sunucular",
-      price: "0",
-      yearlyPrice: "0",
+      price: "249",
+      yearlyPrice: "2490",
       maxPlayers: "32",
       popular: true,
       specs: {
@@ -65,8 +65,8 @@ const Fivem = () => {
     {
       name: "FiveM İş",
       description: "Büyük RP sunucuları",
-      price: "0",
-      yearlyPrice: "0",
+      price: "449",
+      yearlyPrice: "4490",
       maxPlayers: "64",
       popular: false,
       specs: {
@@ -206,8 +206,8 @@ const Fivem = () => {
                     {plan.description}
                   </CardDescription>
                   <div className="py-4">
-                    <div className="text-4xl font-bold text-white mb-2">Fiyat Belirlenecek</div>
-                    <div className="text-sm text-gray-400">Yakında açıklanacak</div>
+                    <span className="text-4xl font-bold text-white">₺{plan.price}</span>
+                    <span className="text-gray-400">/ay</span>
                   </div>
 
                   {/* Player Count */}
