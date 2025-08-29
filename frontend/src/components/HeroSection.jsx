@@ -20,17 +20,14 @@ const HeroSection = () => {
           <div className="space-y-8">
             <div className="space-y-4">
               <h1 className="text-5xl lg:text-7xl font-bold leading-tight">
-                <span className="text-white">Güçlü</span>
+                <span className="text-white">{t('heroTitle')}</span>
                 <br />
                 <span className="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">
-                  Hosting
+                  {t('heroSubtitle')}
                 </span>
-                <br />
-                <span className="text-white">Çözümleri</span>
               </h1>
               <p className="text-xl text-gray-300 max-w-lg">
-                Limithane ile profesyonel web hosting, VPS ve bulut sunucu hizmetleri. 
-                %99.9 uptime garantisi ile işinizi güvende tutun.
+                {t('heroDescription')}
               </p>
             </div>
 
