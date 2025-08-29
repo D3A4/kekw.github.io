@@ -2,7 +2,7 @@ import React from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "../components/ui/card";
 import { Button } from "../components/ui/button";
 import { Badge } from "../components/ui/badge";
-import { Check, Sword, Users, Dragon, Shield, Zap } from "lucide-react";
+import { Check, Sword, Users, Mountain, Shield, Zap } from "lucide-react";
 
 const Metin2 = () => {
   const plans = [
