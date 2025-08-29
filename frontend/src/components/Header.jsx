@@ -95,11 +95,40 @@ const Header = () => {
             ))}
           </nav>
 
-          {/* Customer Panel Button */}
+          {/* Right side - Auth buttons */}
           <div className="flex items-center space-x-4">
-            <Button className="hidden lg:inline-flex bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white px-6 py-2 rounded-lg transition-all duration-200">
-              👤 Müşteri Paneli
-            </Button>
+            {isAuthenticated ? (
+              <div className="flex items-center space-x-4">
+                <div className="hidden lg:flex items-center space-x-2 text-white">
+                  <User className="h-4 w-4" />
+                  <span className="text-sm">{user?.full_name}</span>
+                </div>
+                <Button
+                  variant="outline"
+                  className="border-purple-600 text-purple-400 hover:bg-purple-600 hover:text-white"
+                  onClick={() => window.location.href = '/dashboard'}
+                >
+                  <ShoppingCart className="h-4 w-4 mr-2" />
+                  Panel
+                </Button>
+                <Button
+                  variant="outline"
+                  className="border-red-600 text-red-400 hover:bg-red-600 hover:text-white"
+                  onClick={logout}
+                >
+                  <LogOut className="h-4 w-4 mr-2" />
+                  Çıkış
+                </Button>
+              </div>
+            ) : (
+              <Button
+                className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white px-6 py-2 rounded-lg transition-all duration-200"
+                onClick={() => setShowAuthModal(true)}
+              >
+                <User className="h-4 w-4 mr-2" />
+                Giriş / Kayıt
+              </Button>
+            )}
 
             {/* Mobile Menu Toggle */}
             <button
@@ -138,13 +167,48 @@ const Header = () => {
                   )}
                 </div>
               ))}
-              <Button className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white px-6 py-2 rounded-lg transition-all duration-200 mt-4">
-                👤 Müşteri Paneli
-              </Button>
+              
+              {/* Mobile Auth */}
+              <div className="pt-4 border-t border-gray-800">
+                {isAuthenticated ? (
+                  <div className="space-y-2">
+                    <div className="text-white text-sm">
+                      Merhaba, {user?.full_name}
+                    </div>
+                    <Button
+                      variant="outline"
+                      className="w-full border-purple-600 text-purple-400 hover:bg-purple-600 hover:text-white"
+                      onClick={() => window.location.href = '/dashboard'}
+                    >
+                      Panel
+                    </Button>
+                    <Button
+                      variant="outline"
+                      className="w-full border-red-600 text-red-400 hover:bg-red-600 hover:text-white"
+                      onClick={logout}
+                    >
+                      Çıkış Yap
+                    </Button>
+                  </div>
+                ) : (
+                  <Button
+                    className="w-full bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white px-6 py-2 rounded-lg transition-all duration-200"
+                    onClick={() => setShowAuthModal(true)}
+                  >
+                    Giriş / Kayıt Ol
+                  </Button>
+                )}
+              </div>
             </nav>
           </div>
         )}
       </div>
+      
+      {/* Auth Modal */}
+      <AuthModal 
+        isOpen={showAuthModal} 
+        onClose={() => setShowAuthModal(false)} 
+      />
     </header>
   );
 };
