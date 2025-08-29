@@ -137,7 +137,7 @@ const Footer = () => {
                 <Phone className="w-5 h-5 text-purple-400" />
               </div>
               <div>
-                <div className="text-white font-medium">Telefon</div>
+                <div className="text-white font-medium">{t('phone')}</div>
                 <div className="text-gray-400">+90 (212) 123 45 67</div>
               </div>
             </div>
@@ -147,7 +147,7 @@ const Footer = () => {
                 <Mail className="w-5 h-5 text-blue-400" />
               </div>
               <div>
-                <div className="text-white font-medium">E-posta</div>
+                <div className="text-white font-medium">{t('email')}</div>
                 <div className="text-gray-400">info@limithane.com</div>
               </div>
             </div>
@@ -157,7 +157,7 @@ const Footer = () => {
                 <MapPin className="w-5 h-5 text-green-400" />
               </div>
               <div>
-                <div className="text-white font-medium">Adres</div>
+                <div className="text-white font-medium">{t('address')}</div>
                 <div className="text-gray-400">İstanbul, Türkiye</div>
               </div>
             </div>
