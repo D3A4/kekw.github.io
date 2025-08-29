@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Limithane - Güvenilir ve Hızlı Hosting Çözümleri</title>
+    <meta name="description" content="Profesyonel web hosting, VDS sanal sunucu ve oyun sunucuları. 7/24 teknik destek, %99.9 uptime garantisi. Türkiye'nin güvenilir hosting sağlayıcısı.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌐</text></svg>">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="nav">
+                <div class="logo" onclick="location.reload()">Limithane</div>
+                
+                <!-- Desktop Navigation -->
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#" data-translate="home">Anasayfa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" data-translate="webHosting">Web Hosting</a>
+                        <div class="dropdown">
+                            <a href="#" data-translate="cpanelHosting">cPanel Hosting</a>
+                            <a href="#" data-translate="cpanelReseller">cPanel Reseller</a>
+                            <a href="#" data-translate="corporateHosting">Kurumsal Hosting</a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" data-translate="domain">Domain</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" data-translate="servers">Sanal Sunucular</a>
+                        <div class="dropdown">
+                            <a href="#" data-translate="vdsServer">VDS Sunucu</a>
+                            <a href="#" data-translate="dedicatedServer">Kiralık Sunucu</a>
+                            <a href="#" data-translate="performanceServer">Performans Sunucu</a>
+                            <a href="#" data-translate="nestedServer">Nested Sunucu</a>
+                            <a href="#" data-translate="storageServer">Depolama Sunucu</a>
+                        </div>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" data-translate="gameServers">Oyun Sunucuları</a>
+                        <div class="dropdown">
+                            <a href="#" data-translate="minecraft">Minecraft</a>
+                            <a href="#" data-translate="fivem">FiveM</a>
+                            <a href="#" data-translate="ark">Ark Survival</a>
+                            <a href="#" data-translate="mta">MTA</a>
+                            <a href="#" data-translate="knightOnline">Knight Online</a>
+                            <a href="#" data-translate="metin2">Metin2</a>
+                        </div>
+                    </li>
+                </ul>
+
+                <!-- Header Right Section -->
+                <div class="header-right">
+                    <!-- Language Selector -->
+                    <div class="language-selector">
+                        <button class="lang-button">
+                            🇹🇷 TR <span style="margin-left: 0.5rem;">▼</span>
+                        </button>
+                        <div class="lang-dropdown">
+                            <div class="lang-option active" data-lang="tr">🇹🇷 Türkçe</div>
+                            <div class="lang-option" data-lang="en">🇺🇸 English</div>
+                            <div class="lang-option" data-lang="de">🇩🇪 Deutsch</div>
+                        </div>
+                    </div>
+
+                    <!-- Login Button -->
+                    <a href="https://musteri.limithane.com" class="btn-login" data-translate="loginRegister">Giriş / Kayıt</a>
+
+                    <!-- Mobile Menu Button -->
+                    <button class="mobile-menu-btn">☰</button>
+                </div>
+            </nav>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <ul class="mobile-nav">
+                <li><a href="#" data-translate="home">Anasayfa</a></li>
+                <li><a href="#" data-translate="webHosting">Web Hosting</a></li>
+                <li><a href="#" data-translate="domain">Domain</a></li>
+                <li><a href="#" data-translate="servers">Sanal Sunucular</a></li>
+                <li><a href="#" data-translate="gameServers">Oyun Sunucuları</a></li>
+                <li><a href="https://musteri.limithane.com" data-translate="loginRegister">Giriş / Kayıt</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>
+                    <span data-translate="heroTitle">Güvenilir ve Hızlı</span><br>
+                    <span data-translate="heroSubtitle">Hosting Çözümleri</span>
+                </h1>
+                <p class="hero-subtitle" data-translate="heroDescription">
+                    Profesyonel web hosting, oyun sunucuları ve VDS hizmetleri ile online varlığınızı güçlendirin. 7/24 teknik destek ve %99.9 uptime garantisi.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#pricing" class="btn btn-primary" data-translate="getStarted">Hemen Başla</a>
+                    <a href="#services" class="btn btn-outline" data-translate="viewPlans">Paketleri İncele</a>
+                </div>
+                
+                <!-- Hero Features -->
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <div class="hero-feature-icon">🔒</div>
+                        <h3 data-translate="secure">Güvenli</h3>
+                        <p data-translate="sslCertificate">SSL Sertifikası</p>
+                    </div>
+                    <div class="hero-feature">
+                        <div class="hero-feature-icon">⚡</div>
+                        <h3 data-translate="fast">Hızlı</h3>
+                        <p data-translate="ssdDisks">SSD Diskler</p>
+                    </div>
+                    <div class="hero-feature">
+                        <div class="hero-feature-icon">🌍</div>
+                        <h3 data-translate="global">Global</h3>
+                        <p data-translate="cdnSupport">CDN Desteği</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-translate="servicesTitle">Hosting Hizmetlerimiz</h2>
+                <p data-translate="servicesSubtitle">İşletmenizin büyümesi için ihtiyaç duyduğunuz tüm hosting çözümleri</p>
+            </div>
+            <div class="services-grid">
+                <!-- Web Hosting -->
+                <div class="service-card">
+                    <div class="service-icon">🌐</div>
+                    <h3 data-translate="webHosting">Web Hosting</h3>
+                    <p data-translate="webHostingDesc">Hızlı ve güvenilir web hosting çözümleri. SSD diskler ve unlimited bandwidth ile.</p>
+                    <div class="service-price">₺35<span>/ay</span></div>
+                    <a href="#pricing" class="btn btn-primary" data-translate="orderNow">Sipariş Ver</a>
+                </div>
+
+                <!-- VDS Server -->
+                <div class="service-card">
+                    <div class="service-icon">🖥️</div>
+                    <h3>Sanal Sunucu (VDS)</h3>
+                    <p data-translate="vdsDesc">SSD destekli altyapı, esnek kaynak yönetimi ve tam kontrol imkanıyla projelerinizi güvenle barındırın.</p>
+                    <div class="service-price">₺140<span>/ay</span></div>
+                    <a href="#pricing" class="btn btn-primary" data-translate="orderNow">Sipariş Ver</a>
+                </div>
+
+                <!-- FiveM Server -->
+                <div class="service-card">
+                    <div class="service-icon">🎮</div>
+                    <h3>FiveM Sunucu</h3>
+                    <p data-translate="fivemDesc">GTA V roleplay deneyimi için optimize edilmiş sunucular. Yüksek FPS ve düşük ping garantisi.</p>
+                    <div class="service-price">₺140<span>/ay</span></div>
+                    <a href="#pricing" class="btn btn-primary" data-translate="orderNow">Sipariş Ver</a>
+                </div>
+
+                <!-- Minecraft Server -->
+                <div class="service-card">
+                    <div class="service-icon">⛏️</div>
+                    <h3>Minecraft Sunucu</h3>
+                    <p data-translate="minecraftDesc">Minecraft sunucuları için özel optimize edilmiş altyapı. Mod desteği ve kolay yönetim.</p>
+                    <div class="service-price">₺160<span>/ay</span></div>
+                    <a href="#pricing" class="btn btn-primary" data-translate="orderNow">Sipariş Ver</a>
+                </div>
+
+                <!-- ARK Server -->
+                <div class="service-card">
+                    <div class="service-icon">🦕</div>
+                    <h3>ARK Sunucu</h3>
+                    <p data-translate="arkDesc">ARK Survival Evolved için optimize edilmiş sunucular. Büyük haritalar ve yüksek performans.</p>
+                    <div class="service-price">₺180<span>/ay</span></div>
+                    <a href="#pricing" class="btn btn-primary" data-translate="orderNow">Sipariş Ver</a>
+                </div>
+
+                <!-- Performance VDS -->
+                <div class="service-card">
+                    <div class="service-icon">🚀</div>
+                    <h3>Performans VDS</h3>
+                    <p data-translate="performanceVdsDesc">Yüksek işlem gücü ile yoğun trafiğe sahip projeleriniz için maksimum performans sağlayan VDS çözümleri.</p>
+                    <div class="service-price">₺270<span>/ay</span></div>
+                    <a href="#pricing" class="btn btn-primary" data-translate="orderNow">Sipariş Ver</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section section-dark" id="pricing">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-translate="pricingTitle">Uygun Fiyatlar</h2>
+                <p data-translate="pricingSubtitle">Her bütçeye uygun hosting çözümleri. Şeffaf fiyatlandırma, gizli maliyet yok.</p>
+            </div>
+
+            <!-- Pricing Tabs -->
+            <div class="pricing-tabs">
+                <button class="tab-btn active" data-tab="hosting" data-translate="cpanelTab">cPanel Hosting</button>
+                <button class="tab-btn" data-tab="vds" data-translate="vdsTab">Sanal Sunucu (VDS)</button>
+                <button class="tab-btn" data-tab="games" data-translate="gamesTab">Oyun Sunucuları</button>
+            </div>
+
+            <!-- cPanel Hosting Content -->
+            <div class="pricing-grid tab-content active" id="hosting-content">
+                <!-- Starter -->
+                <div class="pricing-card">
+                    <h3 data-translate="starter">Başlangıç</h3>
+                    <p class="description" data-translate="starterDesc">Kişisel projeler ve küçük siteler için</p>
+                    <div class="price">₺35<span data-translate="monthly">/ay</span></div>
+                    <ul class="features-list">
+                        <li>2 Adet Alan Adı</li>
+                        <li>10 GB NVMe SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Limitsiz E-Posta Hesabı</li>
+                        <li>Ücretsiz SSL</li>
+                        <li>cPanel Kontrol Paneli</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com" class="btn btn-primary" data-translate="selectPlan">Plan Seç</a>
+                </div>
+
+                <!-- Professional -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge" data-translate="mostPopular">En Popüler</div>
+                    <h3 data-translate="professional">Profesyonel</h3>
+                    <p class="description" data-translate="professionalDesc">Büyüyen işletmeler için ideal</p>
+                    <div class="price">₺55<span data-translate="monthly">/ay</span></div>
+                    <ul class="features-list">
+                        <li>5 Adet Alan Adı</li>
+                        <li>Limitsiz NVMe SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Limitsiz E-Posta Hesabı</li>
+                        <li>Limitsiz MySQL Veritabanı</li>
+                        <li>Ücretsiz SSL</li>
+                        <li>cPanel Kontrol Paneli</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com" class="btn btn-primary" data-translate="selectPlan">Plan Seç</a>
+                </div>
+
+                <!-- Business -->
+                <div class="pricing-card">
+                    <h3 data-translate="business">İş</h3>
+                    <p class="description" data-translate="businessDesc">Yüksek trafikli siteler için</p>
+                    <div class="price">₺75<span data-translate="monthly">/ay</span></div>
+                    <ul class="features-list">
+                        <li>10 Adet Alan Adı</li>
+                        <li>Limitsiz NVMe SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Limitsiz E-Posta Hesabı</li>
+                        <li>Limitsiz MySQL Veritabanı</li>
+                        <li>Ücretsiz SSL</li>
+                        <li>cPanel Kontrol Paneli</li>
+                        <li>CloudLinux Altyapısı</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com" class="btn btn-primary" data-translate="selectPlan">Plan Seç</a>
+                </div>
+            </div>
+
+            <!-- VDS Content -->
+            <div class="pricing-grid tab-content" id="vds-content">
+                <!-- VDS #1 -->
+                <div class="pricing-card">
+                    <h3>VDS #1</h3>
+                    <p class="description">4GB DDR4 Ram, 4vCore İşlemci</p>
+                    <div class="price">₺140<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>4GB DDR4 Ram</li>
+                        <li>4vCore E5-2699v4 İşlemci</li>
+                        <li>40GB NVME SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Seçilebilir İşletim Sistemi</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/32" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- VDS #2 -->
+                <div class="pricing-card">
+                    <h3>VDS #2</h3>
+                    <p class="description">6GB DDR4 Ram, 4vCore İşlemci</p>
+                    <div class="price">₺160<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>6GB DDR4 Ram</li>
+                        <li>4vCore E5-2699v4 İşlemci</li>
+                        <li>40GB NVME SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Seçilebilir İşletim Sistemi</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/37" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- VDS #3 - Popular -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Popüler</div>
+                    <h3>VDS #3</h3>
+                    <p class="description">8GB DDR4 Ram, 4vCore İşlemci</p>
+                    <div class="price">₺180<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>8GB DDR4 Ram</li>
+                        <li>4vCore E5-2699v4 İşlemci</li>
+                        <li>60GB NVME SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Seçilebilir İşletim Sistemi</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/103" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- VDS #4 -->
+                <div class="pricing-card">
+                    <h3>VDS #4</h3>
+                    <p class="description">10GB DDR4 Ram, 5vCore İşlemci</p>
+                    <div class="price">₺200<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>10GB DDR4 Ram</li>
+                        <li>5vCore E5-2699v4 İşlemci</li>
+                        <li>70GB NVME SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Seçilebilir İşletim Sistemi</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/104" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- VDS #5 -->
+                <div class="pricing-card">
+                    <h3>VDS #5</h3>
+                    <p class="description">12GB DDR4 Ram, 6vCore İşlemci</p>
+                    <div class="price">₺220<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>12GB DDR4 Ram</li>
+                        <li>6vCore E5-2699v4 İşlemci</li>
+                        <li>80GB NVME SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Seçilebilir İşletim Sistemi</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/105" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- VDS #6 -->
+                <div class="pricing-card">
+                    <h3>VDS #6</h3>
+                    <p class="description">14GB DDR4 Ram, 6vCore İşlemci</p>
+                    <div class="price">₺240<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>14GB DDR4 Ram</li>
+                        <li>6vCore E5-2699v4 İşlemci</li>
+                        <li>100GB NVME SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Seçilebilir İşletim Sistemi</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/106" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- VDS #7 -->
+                <div class="pricing-card">
+                    <h3>VDS #7</h3>
+                    <p class="description">16GB DDR4 Ram, 8vCore İşlemci</p>
+                    <div class="price">₺270<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>16GB DDR4 Ram</li>
+                        <li>8vCore E5-2699v4 İşlemci</li>
+                        <li>100GB NVME SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Seçilebilir İşletim Sistemi</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/107" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- VDS #8 -->
+                <div class="pricing-card">
+                    <h3>VDS #8</h3>
+                    <p class="description">24GB DDR4 Ram, 10vCore İşlemci</p>
+                    <div class="price">₺310<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>24GB DDR4 Ram</li>
+                        <li>10vCore E5-2699v4 İşlemci</li>
+                        <li>120GB NVME SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Seçilebilir İşletim Sistemi</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/108" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- VDS #9 -->
+                <div class="pricing-card">
+                    <h3>VDS #9</h3>
+                    <p class="description">32GB DDR4 Ram, 12vCore İşlemci</p>
+                    <div class="price">₺360<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>32GB DDR4 Ram</li>
+                        <li>12vCore E5-2699v4 İşlemci</li>
+                        <li>150GB NVME SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Seçilebilir İşletim Sistemi</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/109" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- VDS #10 -->
+                <div class="pricing-card">
+                    <h3>VDS #10</h3>
+                    <p class="description">48GB DDR4 Ram, 12vCore İşlemci</p>
+                    <div class="price">₺540<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>48GB DDR4 Ram</li>
+                        <li>12vCore E5-2699v4 İşlemci</li>
+                        <li>350GB NVME SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Seçilebilir İşletim Sistemi</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/110" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- VDS #11 -->
+                <div class="pricing-card">
+                    <h3>VDS #11</h3>
+                    <p class="description">64GB DDR4 Ram, 12vCore İşlemci</p>
+                    <div class="price">₺740<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>64GB DDR4 Ram</li>
+                        <li>12vCore E5-2699v4 İşlemci</li>
+                        <li>500GB NVME SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Seçilebilir İşletim Sistemi</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/111" class="btn btn-primary">Satın Al</a>
+                </div>
+            </div>
+
+            <!-- Games Content -->
+            <div class="pricing-grid tab-content" id="games-content">
+                <!-- FiveM -->
+                <div class="pricing-card">
+                    <h3>FiveM Sunucu</h3>
+                    <p class="description">GTA V roleplay sunucuları</p>
+                    <div class="price">₺140<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>4GB DDR4 Ram</li>
+                        <li>4vCore E5-2699v4 İşlemci</li>
+                        <li>40GB NVMe SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>GTA V Optimize</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com/siparis/server/148" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- Minecraft -->
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Popüler</div>
+                    <h3>Minecraft Sunucu</h3>
+                    <p class="description">Minecraft sunucuları için</p>
+                    <div class="price">₺160<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>6GB DDR4 Ram</li>
+                        <li>4vCore E5-2699v4 İşlemci</li>
+                        <li>40GB NVMe SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>Minecraft Optimize</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com" class="btn btn-primary">Satın Al</a>
+                </div>
+
+                <!-- ARK -->
+                <div class="pricing-card">
+                    <h3>ARK Sunucu</h3>
+                    <p class="description">ARK Survival oyun sunucuları</p>
+                    <div class="price">₺180<span>/aylık</span></div>
+                    <ul class="features-list">
+                        <li>8GB DDR4 Ram</li>
+                        <li>4vCore E5-2699v4 İşlemci</li>
+                        <li>60GB NVMe SSD Depolama</li>
+                        <li>Limitsiz Trafik</li>
+                        <li>ARK Optimize</li>
+                        <li>DDoS Guard</li>
+                    </ul>
+                    <a href="https://musteri.limithane.com" class="btn btn-primary">Satın Al</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Limithane</h3>
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem;">
+                        Türkiye'nin en güvenilir hosting sağlayıcısı. 2015'ten beri kesintisiz hizmet sunuyoruz.
+                    </p>
+                    <div style="display: flex; gap: 1rem; font-size: 1.5rem;">
+                        <a href="#" style="color: var(--accent-purple);">📧</a>
+                        <a href="#" style="color: var(--accent-purple);">📞</a>
+                        <a href="#" style="color: var(--accent-purple);">🌐</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 data-translate="footerServices">Hizmetler</h3>
+                    <ul>
+                        <li><a href="#" data-translate="webHosting">Web Hosting</a></li>
+                        <li><a href="#">Sanal Sunucu (VDS)</a></li>
+                        <li><a href="#" data-translate="gameServers">Oyun Sunucuları</a></li>
+                        <li><a href="#" data-translate="domain">Domain</a></li>
+                        <li><a href="#">SSL Sertifikası</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-translate="footerSupport">Destek</h3>
+                    <ul>
+                        <li><a href="#">Yardım Merkezi</a></li>
+                        <li><a href="#">Canlı Destek</a></li>
+                        <li><a href="#">Ticket Sistemi</a></li>
+                        <li><a href="#">Video Eğitimler</a></li>
+                        <li><a href="#">API Dokümantasyon</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-translate="footerCompany">Şirket</h3>
+                    <ul>
+                        <li><a href="#">Hakkımızda</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Kariyer</a></li>
+                        <li><a href="#">İş Ortaklığı</a></li>
+                        <li><a href="#">Referans Program</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-translate="footerContact">İletişim</h3>
+                    <ul>
+                        <li>📧 info@limithane.com</li>
+                        <li>📞 +90 (212) 123 45 67</li>
+                        <li>📍 İstanbul, Türkiye</li>
+                        <li>🔒 SSL Korumalı</li>
+                        <li>🛡️ DDoS Koruması</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-left">
+                    <p data-translate="allRightsReserved">© 2025 Limithane. Tüm hakları saklıdır.</p>
+                </div>
+                <div class="footer-bottom-right">
+                    <span>🔒 SSL Korumalı</span>
+                    <span>⚡ %99.9 Uptime</span>
+                    <span>🛡️ DDoS Koruması</span>
+                </div>
+            </div>
+            <div class="vat-notice" data-translate="vatDisclaimer">
+                Fiyatlara %20 KDV dahil değildir
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html></absolute_file_name>
+    </file>
