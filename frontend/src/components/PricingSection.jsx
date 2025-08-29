@@ -14,106 +14,142 @@ const PricingSection = () => {
       {
         name: t('starter'),
         description: t('starterDesc'),
-        monthlyPrice: 29,
-        yearlyPrice: 290,
+        monthlyPrice: 35,
+        yearlyPrice: 350,
         popular: false,
         features: [
-          "1 Web Sitesi",
-          "10 GB SSD Depolama",
+          "2 Adet Alan Adı",
+          "10 GB NVMe SSD Depolama",
           t('unlimitedBandwidth'),
+          "Limitsiz E-Posta Hesabı",
           t('freeSSL'),
-          t('cpanelControl'),
-          "Email Desteği"
+          t('cpanelControl')
         ]
       },
       {
         name: t('professional'),
         description: t('professionalDesc'),
-        monthlyPrice: 59,
-        yearlyPrice: 590,
+        monthlyPrice: 55,
+        yearlyPrice: 550,
         popular: true,
         features: [
-          "5 Web Sitesi",
-          "50 GB SSD Depolama",
+          "5 Adet Alan Adı",
+          "Limitsiz NVMe SSD Depolama",
           t('unlimitedBandwidth'),
+          "Limitsiz E-Posta Hesabı",
+          "Limitsiz MySQL Veritabanı",
           t('freeSSL'),
-          t('cpanelControl'),
-          t('support247'),
-          t('dailyBackup'),
-          t('malwareScan')
+          t('cpanelControl')
         ]
       },
       {
         name: t('business'),
         description: t('businessDesc'),
-        monthlyPrice: 99,
-        yearlyPrice: 990,
+        monthlyPrice: 75,
+        yearlyPrice: 750,
         popular: false,
         features: [
-          "Unlimited Web Sitesi",
-          "100 GB SSD Depolama",
+          "10 Adet Alan Adı",
+          "Limitsiz NVMe SSD Depolama", 
           t('unlimitedBandwidth'),
+          "Limitsiz E-Posta Hesabı",
+          "Limitsiz MySQL Veritabanı",
           t('freeSSL'),
           t('cpanelControl'),
-          t('support247'),
-          t('dailyBackup'),
-          t('malwareScan'),
-          "CDN Desteği",
-          "Staging Environment"
+          "CloudLinux Altyapısı"
         ]
       }
     ],
-    vps: [
+    vds: [
       {
-        name: "VPS " + t('starter'),
-        description: "Küçük uygulamalar için",
-        monthlyPrice: 99,
-        yearlyPrice: 990,
+        name: "VDS #1",
+        description: "Başlangıç seviye projeler için",
+        monthlyPrice: 140,
+        yearlyPrice: 1400,
         popular: false,
         features: [
-          "1 CPU Core",
-          "2 GB RAM",
-          "50 GB SSD",
-          "1 TB Bandwidth",
-          t('rootAccess'),
-          "Ubuntu/CentOS",
-          t('monitoring247')
+          "4GB DDR4 RAM",
+          "4vCore E5-2699v4 İşlemci",
+          "40GB NVMe SSD Depolama",
+          t('unlimitedBandwidth'),
+          "Seçilebilir İşletim Sistemi",
+          t('ddosProtection')
         ]
       },
       {
-        name: "VPS " + t('professional'),
-        description: "Orta ölçekli projeler için",
-        monthlyPrice: 199,
-        yearlyPrice: 1990,
+        name: "VDS #3",
+        description: "Orta seviye projeler için",
+        monthlyPrice: 180,
+        yearlyPrice: 1800,
         popular: true,
         features: [
-          "2 CPU Core",
-          "4 GB RAM",
-          "100 GB SSD",
-          "2 TB Bandwidth",
-          t('rootAccess'),
-          "Ubuntu/CentOS",
-          t('monitoring247'),
-          "Snapshot Backup",
-          t('loadBalancer')
+          "8GB DDR4 RAM",
+          "4vCore E5-2699v4 İşlemci", 
+          "60GB NVMe SSD Depolama",
+          t('unlimitedBandwidth'),
+          "Seçilebilir İşletim Sistemi",
+          t('ddosProtection')
         ]
       },
       {
-        name: "VPS " + t('business'),
-        description: "Yüksek performans gereksinimi",
-        monthlyPrice: 399,
-        yearlyPrice: 3990,
+        name: "VDS #7",
+        description: "Yüksek performans gereksinimleri",
+        monthlyPrice: 270,
+        yearlyPrice: 2700,
         popular: false,
         features: [
-          "4 CPU Core",
-          "8 GB RAM",
-          "200 GB SSD",
-          "5 TB Bandwidth",
-          t('rootAccess'),
-          "Ubuntu/CentOS",
-          t('support247'),
-          "Snapshot Backup",
-          t('loadBalancer'),
+          "16GB DDR4 RAM",
+          "8vCore E5-2699v4 İşlemci",
+          "100GB NVMe SSD Depolama", 
+          t('unlimitedBandwidth'),
+          "Seçilebilir İşletim Sistemi",
+          t('ddosProtection')
+        ]
+      }
+    ],
+    fivem: [
+      {
+        name: "FiveM #1",
+        description: "Küçük roleplay sunucuları için",
+        monthlyPrice: 140,
+        yearlyPrice: 1400,
+        popular: false,
+        features: [
+          "4GB DDR4 RAM",
+          "4vCore E5-2699v4 İşlemci",
+          "40GB NVMe SSD Depolama",
+          t('unlimitedBandwidth'),
+          "GTA V Optimize",
+          t('ddosProtection')
+        ]
+      },
+      {
+        name: "FiveM #3",
+        description: "Popüler roleplay sunucuları",
+        monthlyPrice: 180,
+        yearlyPrice: 1800,
+        popular: true,
+        features: [
+          "8GB DDR4 RAM", 
+          "4vCore E5-2699v4 İşlemci",
+          "60GB NVMe SSD Depolama",
+          t('unlimitedBandwidth'),
+          "GTA V Optimize",
+          t('ddosProtection')
+        ]
+      },
+      {
+        name: "FiveM #7",
+        description: "Büyük roleplay sunucuları",
+        monthlyPrice: 270,
+        yearlyPrice: 2700,
+        popular: false,
+        features: [
+          "16GB DDR4 RAM",
+          "8vCore E5-2699v4 İşlemci", 
+          "100GB NVMe SSD Depolama",
+          t('unlimitedBandwidth'),
+          "GTA V Optimize",
           t('ddosProtection')
         ]
       }
