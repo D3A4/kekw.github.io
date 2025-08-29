@@ -167,18 +167,18 @@ const Footer = () => {
         {/* Newsletter */}
         <div className="mt-12 pt-8 border-t border-gray-800">
           <div className="max-w-md mx-auto md:mx-0">
-            <h3 className="text-white font-semibold mb-4">Bülten Aboneliği</h3>
+            <h3 className="text-white font-semibold mb-4">{t('newsletter')}</h3>
             <p className="text-gray-400 mb-4 text-sm">
-              Hosting dünyasındaki son gelişmeler ve özel kampanyalarımızdan haberdar olun.
+              {t('newsletterDesc')}
             </p>
             <div className="flex">
               <input
                 type="email"
-                placeholder="E-posta adresiniz"
+                placeholder={t('emailPlaceholder')}
                 className="flex-1 bg-gray-800 border border-gray-700 rounded-l-lg px-4 py-2 text-white focus:outline-none focus:border-purple-500"
               />
               <button className="bg-gradient-to-r from-purple-600 to-blue-600 text-white px-6 py-2 rounded-r-lg hover:from-purple-700 hover:to-blue-700 transition-all duration-200">
-                Abone Ol
+                {t('subscribe')}
               </button>
             </div>
           </div>
