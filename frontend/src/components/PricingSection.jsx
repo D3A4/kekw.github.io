@@ -71,9 +71,9 @@ const PricingSection = () => {
           "4GB DDR4 RAM",
           "4vCore E5-2699v4 İşlemci",
           "40GB NVMe SSD Depolama",
-          t('unlimitedBandwidth'),
+          "Limitsiz Trafik",
           "Seçilebilir İşletim Sistemi",
-          t('ddosProtection')
+          "DDoS Guard"
         ]
       },
       {
@@ -86,9 +86,9 @@ const PricingSection = () => {
           "8GB DDR4 RAM",
           "4vCore E5-2699v4 İşlemci", 
           "60GB NVMe SSD Depolama",
-          t('unlimitedBandwidth'),
+          "Limitsiz Trafik",
           "Seçilebilir İşletim Sistemi",
-          t('ddosProtection')
+          "DDoS Guard"
         ]
       },
       {
@@ -101,16 +101,16 @@ const PricingSection = () => {
           "16GB DDR4 RAM",
           "8vCore E5-2699v4 İşlemci",
           "100GB NVMe SSD Depolama", 
-          t('unlimitedBandwidth'),
+          "Limitsiz Trafik",
           "Seçilebilir İşletim Sistemi",
-          t('ddosProtection')
+          "DDoS Guard"
         ]
       }
     ],
-    fivem: [
+    gameservers: [
       {
-        name: "FiveM #1",
-        description: "Küçük roleplay sunucuları için",
+        name: "FiveM Sunucu",
+        description: "GTA V roleplay sunucuları",
         monthlyPrice: 140,
         yearlyPrice: 1400,
         popular: false,
@@ -118,39 +118,39 @@ const PricingSection = () => {
           "4GB DDR4 RAM",
           "4vCore E5-2699v4 İşlemci",
           "40GB NVMe SSD Depolama",
-          t('unlimitedBandwidth'),
+          "Limitsiz Trafik",
           "GTA V Optimize",
-          t('ddosProtection')
+          "DDoS Guard"
         ]
       },
       {
-        name: "FiveM #3",
-        description: "Popüler roleplay sunucuları",
-        monthlyPrice: 180,
-        yearlyPrice: 1800,
+        name: "Minecraft Sunucu",
+        description: "Minecraft sunucuları için",
+        monthlyPrice: 160,
+        yearlyPrice: 1600,
         popular: true,
         features: [
-          "8GB DDR4 RAM", 
+          "6GB DDR4 RAM", 
           "4vCore E5-2699v4 İşlemci",
-          "60GB NVMe SSD Depolama",
-          t('unlimitedBandwidth'),
-          "GTA V Optimize",
-          t('ddosProtection')
+          "40GB NVMe SSD Depolama",
+          "Limitsiz Trafik",
+          "Minecraft Optimize",
+          "DDoS Guard"
         ]
       },
       {
-        name: "FiveM #7",
-        description: "Büyük roleplay sunucuları",
-        monthlyPrice: 270,
-        yearlyPrice: 2700,
+        name: "ARK Sunucu",
+        description: "ARK Survival oyun sunucuları",
+        monthlyPrice: 180,
+        yearlyPrice: 1800,
         popular: false,
         features: [
-          "16GB DDR4 RAM",
-          "8vCore E5-2699v4 İşlemci", 
-          "100GB NVMe SSD Depolama",
-          t('unlimitedBandwidth'),
-          "GTA V Optimize",
-          t('ddosProtection')
+          "8GB DDR4 RAM",
+          "4vCore E5-2699v4 İşlemci", 
+          "60GB NVMe SSD Depolama",
+          "Limitsiz Trafik",
+          "ARK Optimize",
+          "DDoS Guard"
         ]
       }
     ]
