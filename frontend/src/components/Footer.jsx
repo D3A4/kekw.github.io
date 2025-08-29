@@ -11,6 +11,7 @@ import {
   Shield,
   Headphones
 } from "lucide-react";
+import { useLanguage } from "../contexts/LanguageContext";
 
 const Footer = () => {
   const footerSections = [
