@@ -1,39 +1,48 @@
 import React, { useState } from "react";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Menu, X, User, LogOut, ShoppingCart } from "lucide-react";
 import { Button } from "./ui/button";
+import { useAuth } from "../contexts/AuthContext";
+import AuthModal from "./AuthModal";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [activeDropdown, setActiveDropdown] = useState(null);
+  const [showAuthModal, setShowAuthModal] = useState(false);
+  const { user, logout, isAuthenticated } = useAuth();
 
   const navItems = [
     { title: "Ana Sayfa", href: "/" },
-    { title: "nShield", href: "/nshield" },
     {
-      title: "Hosting",
+      title: "Web Hosting",
       href: "/hosting",
       dropdown: [
-        { title: "Web Hosting", href: "/web-hosting" },
-        { title: "WordPress Hosting", href: "/wordpress-hosting" },
-        { title: "Reseller Hosting", href: "/reseller-hosting" },
+        { title: "cPanel Hosting", href: "/cpanel-hosting" },
+        { title: "cPanel Reseller", href: "/cpanel-reseller" },
+        { title: "Kurumsal Hosting", href: "/corporate-hosting" },
       ],
     },
+    { title: "Alan Adı", href: "/domain" },
     {
       title: "Sunucular",
       href: "/servers",
       dropdown: [
-        { title: "VPS Sunucu", href: "/vps" },
-        { title: "Dedike Sunucu", href: "/dedicated" },
-        { title: "Cloud Sunucu", href: "/cloud" },
+        { title: "VDS Sunucu", href: "/vds" },
+        { title: "Dedicated Server", href: "/dedicated-server" },
+        { title: "Performance Server", href: "/performance-server" },
+        { title: "Nested Server", href: "/nested-server" },
+        { title: "Storage Server", href: "/storage-server" },
       ],
     },
     {
-      title: "Destek",
-      href: "/support",
+      title: "Oyun Sunucuları", 
+      href: "/game-servers",
       dropdown: [
-        { title: "Yardım Merkezi", href: "/help" },
-        { title: "İletişim", href: "/contact" },
-        { title: "Canlı Destek", href: "/live-support" },
+        { title: "Minecraft", href: "/minecraft" },
+        { title: "FiveM", href: "/fivem" },
+        { title: "Ark Survival", href: "/ark" },
+        { title: "MTA San Andreas", href: "/mta" },
+        { title: "Knight Online", href: "/knight-online" },
+        { title: "Metin2", href: "/metin2" },
       ],
     },
   ];
