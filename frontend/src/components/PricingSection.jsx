@@ -190,17 +190,17 @@ const PricingSection = () => {
                     : "text-gray-400 hover:text-white"
                 }`}
               >
-                VDS Sunucu
+                Sanal Sunucu (VDS)
               </button>
               <button
-                onClick={() => setSelectedCategory("fivem")}
+                onClick={() => setSelectedCategory("gameservers")}
                 className={`px-6 py-2 rounded-md transition-all duration-200 ${
-                  selectedCategory === "fivem"
+                  selectedCategory === "gameservers"
                     ? "bg-purple-600 text-white"
                     : "text-gray-400 hover:text-white"
                 }`}
               >
-                FiveM Sunucu
+                Oyun Sunucuları
               </button>
             </div>
           </div>
