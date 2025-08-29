@@ -1,7 +1,10 @@
 import React from "react";
 import { Star, Quote } from "lucide-react";
+import { useLanguage } from "../contexts/LanguageContext";
 
 const TestimonialsSection = () => {
+  const { t } = useLanguage();
+  
   const testimonials = [
     {
       name: "Ahmet Yılmaz",
@@ -58,11 +61,10 @@ const TestimonialsSection = () => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
-            Müşteri <span className="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">Yorumları</span>
+            {t('testimonialsTitle').split(' ')[0]} <span className="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">{t('testimonialsTitle').split(' ').slice(1).join(' ')}</span>
           </h2>
           <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-            Binlerce mutlu müşterimizin deneyimlerini okuyun. Limithane ailesine katılanların 
-            başarı hikayelerini keşfedin.
+            {t('testimonialsSubtitle')}
           </p>
         </div>
 
@@ -112,10 +114,10 @@ const TestimonialsSection = () => {
         {/* Stats */}
         <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8">
           {[
-            { number: "50,000+", label: "Aktif Müşteri" },
-            { number: "%99.9", label: "Uptime Oranı" },
-            { number: "24/7", label: "Teknik Destek" },
-            { number: "15+", label: "Ülkede Hizmet" }
+            { number: "50,000+", label: t('activeCustomers') },
+            { number: "%99.9", label: t('uptimeRate') },
+            { number: "24/7", label: t('technicalSupport') },
+            { number: "15+", label: t('countriesServed') }
           ].map((stat, idx) => (
             <div key={idx} className="text-center group">
               <div className="text-3xl font-bold text-white mb-2 group-hover:text-purple-400 transition-colors duration-200">
